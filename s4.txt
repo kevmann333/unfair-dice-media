@@ -1,0 +1,9 @@
+Three holes, two foxes, one bird that knows. You pick one, the bird opens another and shows a fox. Do you stay or switch? I simulated 10,000 rabbits for each choice: 3,256 lived by staying, 6,664 by switching.
+
+This is the Monty Hall problem. The bird always knows where the foxes are, always opens a hole you did not pick, and always shows a fox.
+
+More experiments on the channel: https://youtu.be/jR2_qv5Vz0o
+
+Own simulation, own animation, synthetic narration.
+
+#montyhall #probability #simulation
