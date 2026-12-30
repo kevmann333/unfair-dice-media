@@ -1,0 +1,531 @@
+1
+00:00:00,150 --> 00:00:02,579
+These two animals used to be the same rabbit.
+
+2
+00:00:02,919 --> 00:00:07,036
+One million years ago, their ancestors were split up, on two islands.
+
+3
+00:00:07,056 --> 00:00:09,613
+One island had foxes. The other one didn't.
+
+4
+00:00:10,283 --> 00:00:12,167
+This one now weighs half a kilo.
+
+5
+00:00:12,187 --> 00:00:14,547
+It is built almost entirely out of legs.
+
+6
+00:00:15,217 --> 00:00:17,839
+And this one weighs about as much as a small dog.
+
+7
+00:00:17,859 --> 00:00:21,613
+It has never seen a fox, and it has forgotten how to be afraid of one.
+
+8
+00:00:22,283 --> 00:00:25,163
+At the end of this video, the sea between them disappears.
+
+9
+00:00:25,183 --> 00:00:26,913
+And only one of them survives that.
+
+10
+00:00:27,833 --> 00:00:29,964
+Here is how it started. Two islands.
+
+11
+00:00:29,984 --> 00:00:34,384
+The same size, the same plants, and the same four hundred rabbits on each.
+
+12
+00:00:34,724 --> 00:00:37,250
+Then I added twenty foxes to the left one.
+
+13
+00:00:37,270 --> 00:00:38,947
+That is the only difference.
+
+14
+00:00:39,867 --> 00:00:43,878
+This is a real simulation. Every rabbit finds its own food, has
+
+15
+00:00:43,898 --> 00:00:46,374
+its own babies, and dies its own death.
+
+16
+00:00:46,394 --> 00:00:48,678
+And every rabbit carries four genes.
+
+17
+00:00:49,018 --> 00:00:52,338
+How big it gets. How much of its body goes into speed.
+
+18
+00:00:52,358 --> 00:00:55,555
+How alert it is. And how many babies it has at once.
+
+19
+00:00:55,895 --> 00:00:59,174
+Babies copy their parents, with tiny random mistakes.
+
+20
+00:00:59,194 --> 00:01:01,416
+Nobody tells them what to turn into.
+
+21
+00:01:01,436 --> 00:01:05,213
+I set the rules, I press start, and I wait one million years.
+
+22
+00:01:06,133 --> 00:01:07,831
+It almost ended after six.
+
+23
+00:01:08,171 --> 00:01:11,049
+On Fox Island, the rabbits doubled in two years.
+
+24
+00:01:11,069 --> 00:01:15,154
+Then the foxes caught up. By year six, there were twenty two rabbits
+
+25
+00:01:15,174 --> 00:01:16,663
+left on the whole island.
+
+26
+00:01:17,003 --> 00:01:20,032
+With nothing left to hunt, the foxes starve too.
+
+27
+00:01:20,052 --> 00:01:24,287
+The rabbits recover, the foxes come back, and it all crashes again.
+
+28
+00:01:24,307 --> 00:01:26,447
+Three times in about thirty years.
+
+29
+00:01:27,367 --> 00:01:30,042
+But look at who survived. The slow ones are gone.
+
+30
+00:01:30,062 --> 00:01:33,563
+The ones that are left were a little faster, so their babies are
+
+31
+00:01:33,583 --> 00:01:34,664
+a little faster too.
+
+32
+00:01:35,004 --> 00:01:38,466
+By year one hundred, the rabbits are back above three thousand,
+
+33
+00:01:38,486 --> 00:01:40,234
+and they are a different animal.
+
+34
+00:01:40,254 --> 00:01:44,435
+The speed gene has gone from the middle of the scale almost to the very top.
+
+35
+00:01:44,775 --> 00:01:48,942
+They also shrink. A smaller body is harder to spot, quicker to grow
+
+36
+00:01:48,962 --> 00:01:50,380
+up, and easier to move.
+
+37
+00:01:51,300 --> 00:01:53,684
+Now the other island. Year one hundred.
+
+38
+00:01:53,704 --> 00:01:56,827
+Almost nothing has happened. Same size. Same shape.
+
+39
+00:01:57,167 --> 00:01:59,639
+But one thing is already going away. Fear.
+
+40
+00:01:59,979 --> 00:02:03,873
+Looking up to check for danger costs time, and time is food.
+
+41
+00:02:03,893 --> 00:02:07,852
+With no foxes, the nervous rabbits are simply hungry rabbits.
+
+42
+00:02:07,872 --> 00:02:11,113
+By year three hundred, alertness is close to zero.
+
+43
+00:02:12,033 --> 00:02:14,283
+That part is not just my simulation.
+
+44
+00:02:14,303 --> 00:02:18,697
+In twenty fourteen, researchers compared sixty six species of lizards.
+
+45
+00:02:18,717 --> 00:02:22,796
+The further an island was from the mainland, the closer you could
+
+46
+00:02:22,816 --> 00:02:24,813
+walk before the lizard ran away.
+
+47
+00:02:25,733 --> 00:02:28,016
+And then the quiet island gets strange.
+
+48
+00:02:28,036 --> 00:02:31,558
+With no foxes, your biggest enemy is the rabbit next to you.
+
+49
+00:02:31,898 --> 00:02:36,235
+A bigger rabbit pushes the others off the good grass, and gets through
+
+50
+00:02:36,255 --> 00:02:40,156
+winter on its fat. So every generation, big wins by a tiny bit.
+
+51
+00:02:40,496 --> 00:02:43,288
+Year three hundred. One point eight kilos.
+
+52
+00:02:43,308 --> 00:02:47,238
+Year one thousand. Almost six. Year three thousand. Twelve.
+
+53
+00:02:47,578 --> 00:02:52,002
+But giants eat like giants. The island that used to feed three thousand
+
+54
+00:02:52,022 --> 00:02:54,380
+rabbits now feeds about seven hundred.
+
+55
+00:02:55,300 --> 00:02:59,945
+If a twelve kilo rabbit sounds like a mistake in my code, meet Nuralagus
+
+56
+00:02:59,965 --> 00:03:04,091
+rex. It lived on the island of Minorca, a few million years ago.
+
+57
+00:03:04,431 --> 00:03:06,275
+About twelve kilos. Small eyes.
+
+58
+00:03:06,295 --> 00:03:09,281
+Small ears. A spine so stiff that it couldn't hop.
+
+59
+00:03:09,301 --> 00:03:13,008
+And on its island, there was almost nothing around to hunt it.
+
+60
+00:03:13,348 --> 00:03:17,651
+My rules are far simpler than real life, so this doesn't prove anything.
+
+61
+00:03:17,671 --> 00:03:20,413
+But nature has already built this animal once.
+
+62
+00:03:21,333 --> 00:03:24,255
+Back to Fox Island, where nobody is relaxing.
+
+63
+00:03:24,275 --> 00:03:26,412
+Because the foxes have genes too.
+
+64
+00:03:26,752 --> 00:03:29,058
+Fast rabbits only feed fast foxes.
+
+65
+00:03:29,078 --> 00:03:32,547
+So the foxes get faster. So the rabbits get faster.
+
+66
+00:03:32,567 --> 00:03:37,336
+The foxes even shrink, from five and a half kilos down to two, because
+
+67
+00:03:37,356 --> 00:03:39,183
+small foxes need less food.
+
+68
+00:03:39,523 --> 00:03:43,630
+After one hundred thousand years, both are about as fast as my rules
+
+69
+00:03:43,650 --> 00:03:47,636
+allow. And the foxes still catch around two thousand three hundred
+
+70
+00:03:47,656 --> 00:03:49,274
+rabbits. Every single year.
+
+71
+00:03:49,614 --> 00:03:51,835
+Biologists call this the Red Queen.
+
+72
+00:03:51,855 --> 00:03:55,613
+You run as hard as you can, just to stay in the same place.
+
+73
+00:03:56,533 --> 00:04:00,104
+And then, for a very long time, both islands barely change.
+
+74
+00:04:00,124 --> 00:04:04,364
+After the first few thousand years, the bodies are basically finished.
+
+75
+00:04:04,704 --> 00:04:06,759
+Only one thing never settles down.
+
+76
+00:04:06,779 --> 00:04:11,092
+The number of giants. Some centuries there are more than eight hundred.
+
+77
+00:04:11,112 --> 00:04:12,984
+In others, barely four hundred.
+
+78
+00:04:13,004 --> 00:04:15,913
+Remember that. It is about to decide everything.
+
+79
+00:04:16,833 --> 00:04:18,780
+Because now, the sea level drops.
+
+80
+00:04:18,800 --> 00:04:21,461
+A strip of sand comes up between the islands.
+
+81
+00:04:21,481 --> 00:04:25,513
+And for the first time in a million years, somebody can walk across.
+
+82
+00:04:26,433 --> 00:04:30,895
+So, place your bet. On the left, more than six thousand tiny sprinters,
+
+83
+00:04:30,915 --> 00:04:34,114
+with one hundred and fifty foxes right behind them.
+
+84
+00:04:34,454 --> 00:04:37,826
+On the right, a few hundred giants, who have never met a predator,
+
+85
+00:04:37,846 --> 00:04:39,778
+and couldn't outrun one if they tried.
+
+86
+00:04:40,118 --> 00:04:41,900
+I would have bet on the massacre.
+
+87
+00:04:41,920 --> 00:04:45,613
+That is what usually happens to animals that forget about predators.
+
+88
+00:04:46,533 --> 00:04:50,587
+The foxes cross over, and find the biggest, slowest, calmest rabbits
+
+89
+00:04:50,607 --> 00:04:54,300
+they have ever seen. And they almost never manage to kill one.
+
+90
+00:04:54,640 --> 00:04:57,939
+A two kilo fox, against a seventeen kilo rabbit.
+
+91
+00:04:57,959 --> 00:05:02,295
+In a million years without foxes, the giants became something a
+
+92
+00:05:02,315 --> 00:05:04,369
+fox can't handle. By accident.
+
+93
+00:05:04,709 --> 00:05:06,815
+So the real fight isn't about teeth.
+
+94
+00:05:06,835 --> 00:05:10,181
+It's about grass. The giants eat what the sprinters need.
+
+95
+00:05:10,201 --> 00:05:13,192
+The sprinters have far more babies than the giants.
+
+96
+00:05:13,212 --> 00:05:15,613
+And both of them are running out of time.
+
+97
+00:05:16,533 --> 00:05:18,497
+Here is how it went the first time.
+
+98
+00:05:18,517 --> 00:05:22,352
+By year eight, the sprinters had crashed from more than six thousand
+
+99
+00:05:22,372 --> 00:05:24,336
+down to two hundred and twenty one.
+
+100
+00:05:24,356 --> 00:05:27,283
+For a moment, there were more giants than sprinters.
+
+101
+00:05:27,623 --> 00:05:31,623
+But the foxes had crashed too. And a sprinter needs one quiet year
+
+102
+00:05:31,643 --> 00:05:35,521
+to fill an island with babies. By year twenty, there were almost
+
+103
+00:05:35,541 --> 00:05:39,480
+twelve thousand of them. By year forty, there was one giant left.
+
+104
+00:05:40,400 --> 00:05:42,704
+I didn't want to trust one single ending.
+
+105
+00:05:42,724 --> 00:05:46,673
+So I built three separate worlds, waited until the bodies had settled,
+
+106
+00:05:46,693 --> 00:05:50,245
+let the islands meet at a hundred and eighty different moments,
+
+107
+00:05:50,265 --> 00:05:52,796
+and replayed every meeting twenty four times.
+
+108
+00:05:53,136 --> 00:05:56,510
+That is four thousand, three hundred and twenty endings.
+
+109
+00:05:56,530 --> 00:05:59,783
+In every single one, only one kind of rabbit was left.
+
+110
+00:05:59,803 --> 00:06:02,147
+On average, it took thirty three years.
+
+111
+00:06:03,067 --> 00:06:05,933
+The sprinters won two thousand and five times.
+
+112
+00:06:05,953 --> 00:06:09,384
+The giants won two thousand, three hundred and fifteen.
+
+113
+00:06:09,404 --> 00:06:10,577
+Almost a coin flip.
+
+114
+00:06:10,917 --> 00:06:12,940
+The biggest losers were the foxes.
+
+115
+00:06:12,960 --> 00:06:16,547
+In seven out of ten endings, there wasn't a single one left.
+
+116
+00:06:17,467 --> 00:06:19,534
+So I looked for whatever decides it.
+
+117
+00:06:19,554 --> 00:06:23,303
+It wasn't speed. It was how many giants were alive on the day the
+
+118
+00:06:23,323 --> 00:06:24,231
+bridge appeared.
+
+119
+00:06:24,571 --> 00:06:28,258
+With fewer than five hundred giants, they win sixteen percent of
+
+120
+00:06:28,278 --> 00:06:30,748
+the time. In the five hundreds, fifty four.
+
+121
+00:06:30,768 --> 00:06:32,775
+In the six hundreds, seventy seven.
+
+122
+00:06:32,795 --> 00:06:35,324
+And with seven hundred or more, eighty four.
+
+123
+00:06:35,664 --> 00:06:38,946
+A million years of evolution built both of these animals.
+
+124
+00:06:38,966 --> 00:06:43,580
+But the winner depends on whether the sea drops in a good century, or a bad one.
+
+125
+00:06:44,500 --> 00:06:48,428
+My own million year world had five hundred and forty seven giants
+
+126
+00:06:48,448 --> 00:06:51,647
+on that day. So I replayed that day a thousand times.
+
+127
+00:06:51,667 --> 00:06:54,380
+The giants won two hundred and seventy three.
+
+128
+00:06:55,300 --> 00:06:58,181
+Evolution builds the players. Luck picks the day.
+
+129
+00:06:58,521 --> 00:07:01,671
+The full rules of the simulation are in the description.
+
+130
+00:07:01,691 --> 00:07:04,389
+And tell me which animal I should split up next.
+
+131
+00:07:04,729 --> 00:07:08,933
+If you like it when luck beats everything else, I also tested whether
+
+132
+00:07:08,953 --> 00:07:11,689
+going first is unfair, in nine classic games.
+
+133
+00:07:11,709 --> 00:07:13,097
+That one is right here.

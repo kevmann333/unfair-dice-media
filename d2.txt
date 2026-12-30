@@ -1,0 +1,35 @@
+I put the same 400 rabbits on two islands. One had foxes, the other didn't. After one million simulated years, one island had half-kilo sprinters and the other had 17-kilo giants with no fear at all. Then the sea dropped, and the two islands became one.
+
+This is a real simulation, not a script: every rabbit eats, breeds and dies on its own, and nobody tells it what to become.
+
+Chapters
+0:00 The same rabbit, twice
+0:27 Two islands, one difference
+0:39 How the simulation works
+1:05 It almost ends after six years
+1:26 Fox Island: built for speed
+1:50 The other island loses its fear
+2:25 Why the rabbits become giants
+2:54 The real giant rabbit of Minorca
+3:20 The Red Queen
+3:56 The number that decides everything
+4:16 The sea drops
+5:16 The first meeting
+5:40 4,320 endings
+6:17 What decides who survives
+6:54 Which animal next?
+
+How the model works
+One step is one year. Rabbits carry four genes (body size, speed, alertness, litter size), foxes carry two (body size, speed). Each young rabbit takes every gene from one of its two parents, with a small random change. Bigger rabbits win more food but need more, breed more slowly, are easier to spot and are slower. Alert rabbits escape more often but eat less. Foxes rarely manage to kill rabbits much heavier than themselves.
+Simplifications: no seasons or weather, no diseases, foxes hold territories (150 at most), an island holds 12,000 rabbits at most, foxes have a little other food, and if the foxes die out, a few new ones arrive (4 times in one million years). When the islands join, the two kinds of rabbit do not interbreed. I chose the rules and numbers, so treat this as a thought experiment you can watch, not as a forecast.
+The 4,320 replays come from three separate worlds, with 180 different meeting years between year 4,000 and year 21,700. The million year world was replayed another 1,000 times: the giants won 273.
+
+Sources (checked December 2026)
+Nuralagus rex: Quintana, Köhler and Moyà-Solà 2011, Journal of Vertebrate Paleontology, https://phys.org/news/2011-03-nuralagus-rex-giant-extinct-rabbit.html
+Island tameness in 66 lizard species: Cooper, Pyron and Garland 2014, Proceedings of the Royal Society B, https://pmc.ncbi.nlm.nih.gov/articles/PMC4083782
+
+Simulation, animation, script and music are my own. The narration is a synthetic voice.
+
+Watch next: Is Going First Unfair? https://youtu.be/M61J59pGNWI
+
+#evolution #simulation
