@@ -7,501 +7,509 @@ This thing has no brain. It has no bones.
 And it runs ninety two kilometers per hour.
 
 3
-00:00:05,611 --> 00:00:08,847
-Three hundred generations earlier, its family looked like this.
+00:00:05,611 --> 00:00:08,813
+Three hundred generations earlier, its world looked like this.
 
 4
-00:00:11,117 --> 00:00:15,282
+00:00:11,083 --> 00:00:15,249
 Nobody designed the fast one. I just sent a fox after a thousand
 
 5
-00:00:15,302 --> 00:00:18,029
+00:00:15,269 --> 00:00:17,995
 random blobs. Again, and again, and again.
 
 6
-00:00:18,369 --> 00:00:21,820
+00:00:18,335 --> 00:00:21,786
 Then I took them to the ice, to the Moon, and to the gravity of
 
 7
-00:00:21,840 --> 00:00:25,401
+00:00:21,806 --> 00:00:25,368
 Jupiter. And on Jupiter, something happened that made me think my
 
 8
-00:00:25,421 --> 00:00:26,613
+00:00:25,388 --> 00:00:26,580
 simulation was broken.
 
 9
-00:00:27,533 --> 00:00:31,148
+00:00:27,500 --> 00:00:31,115
 Here is how you build a blob. Take a few points and throw them on
 
 10
-00:00:31,168 --> 00:00:33,273
+00:00:31,135 --> 00:00:33,240
 the ground. Connect them with muscles.
 
 11
-00:00:33,613 --> 00:00:37,430
+00:00:33,580 --> 00:00:37,397
 Every muscle squeezes and lets go, in its own fixed rhythm.
 
 12
-00:00:37,450 --> 00:00:41,722
+00:00:37,417 --> 00:00:41,689
 That's it. No brain, no plan. It doesn't even know there is a fox.
 
 13
-00:00:41,742 --> 00:00:44,713
+00:00:41,709 --> 00:00:44,680
 I added the eyes, because I felt bad for them.
 
 14
-00:00:45,633 --> 00:00:48,300
+00:00:45,600 --> 00:00:48,267
 Generation zero. One thousand random blobs.
 
 15
-00:00:48,320 --> 00:00:52,299
+00:00:48,287 --> 00:00:52,265
 They get twelve seconds, and a six meter head start on a fox who
 
 16
-00:00:52,319 --> 00:00:54,360
+00:00:52,285 --> 00:00:54,327
 is walking slower than a toddler.
 
 17
-00:00:54,700 --> 00:00:56,992
+00:00:54,667 --> 00:00:56,958
 Eight hundred and thirty eight get caught.
 
 18
-00:00:57,012 --> 00:00:58,697
+00:00:56,978 --> 00:00:58,664
 Most of them never really move.
 
 19
-00:00:58,717 --> 00:01:00,513
+00:00:58,684 --> 00:01:00,480
 They just lie there, and vibrate.
 
 20
-00:01:02,933 --> 00:01:05,488
+00:01:02,900 --> 00:01:05,455
 And one hundred and eighty of them do move.
 
 21
-00:01:05,508 --> 00:01:06,447
+00:01:05,475 --> 00:01:06,413
 Towards the fox.
 
 22
-00:01:09,167 --> 00:01:12,981
+00:01:09,133 --> 00:01:12,948
 But one blob, number four hundred and seven, falls forward, and
 
 23
-00:01:13,001 --> 00:01:15,599
+00:01:12,968 --> 00:01:15,566
 forward again. Fourteen point seven meters.
 
 24
-00:01:15,619 --> 00:01:17,547
+00:01:15,586 --> 00:01:17,513
 The first champion of the world.
 
 25
-00:01:19,967 --> 00:01:23,441
+00:01:19,933 --> 00:01:23,407
 Now the rule. The better you do, the more children you get.
 
 26
-00:01:23,461 --> 00:01:26,816
+00:01:23,427 --> 00:01:26,783
 Children are copies of their parent, with small mistakes.
 
 27
-00:01:26,836 --> 00:01:29,718
+00:01:26,803 --> 00:01:29,684
 A longer muscle. A new point. A different rhythm.
 
 28
-00:01:30,058 --> 00:01:34,147
+00:01:30,024 --> 00:01:34,113
 And whenever more than half of them get away, the fox gets four percent faster.
 
 29
-00:01:36,067 --> 00:01:40,680
+00:01:36,033 --> 00:01:40,647
 Generation five. The flopping turns into something you could almost call walking.
 
 30
-00:01:44,600 --> 00:01:48,591
+00:01:44,567 --> 00:01:48,557
 Generation twenty. The best one makes eighty eight meters in twelve
 
 31
-00:01:48,611 --> 00:01:53,080
+00:01:48,577 --> 00:01:53,047
 seconds. The fox has almost doubled its speed, and most of them don't care.
 
 32
-00:01:57,000 --> 00:01:58,905
+00:01:56,967 --> 00:01:58,872
 But something else has happened.
 
 33
-00:01:58,925 --> 00:02:01,072
+00:01:58,892 --> 00:02:01,038
 We started with a thousand families.
 
 34
-00:02:01,092 --> 00:02:04,020
+00:02:01,058 --> 00:02:03,987
 By generation sixteen, there is exactly one left.
 
 35
-00:02:04,360 --> 00:02:08,340
+00:02:04,327 --> 00:02:08,307
 Every single blob in this world now descends from the same ancestor.
 
 36
-00:02:08,360 --> 00:02:11,752
+00:02:08,327 --> 00:02:11,719
 And it wasn't our champion, number four hundred and seven.
 
 37
-00:02:11,772 --> 00:02:16,047
+00:02:11,739 --> 00:02:16,013
 His whole family is gone. Being the fastest on day one was worth nothing.
 
 38
-00:02:16,967 --> 00:02:20,857
+00:02:16,933 --> 00:02:20,824
 Generation thirty seven. To get the world record of Usain Bolt,
 
 39
-00:02:20,877 --> 00:02:25,016
+00:02:20,844 --> 00:02:24,982
 you need an average of thirty seven and a half kilometers per hour.
 
 40
-00:02:25,036 --> 00:02:29,547
+00:02:25,002 --> 00:02:29,513
 This blob just passed him. With one eye on the finish line, and no knees.
 
 41
-00:02:32,967 --> 00:02:37,163
+00:02:32,933 --> 00:02:37,130
 And it is a fragile thing. I took the final champion of this world,
 
 42
-00:02:37,183 --> 00:02:39,303
+00:02:37,150 --> 00:02:39,270
 and gave it one thousand children.
 
 43
-00:02:39,323 --> 00:02:41,758
+00:02:39,290 --> 00:02:41,724
 Each one with just a few tiny mistakes.
 
 44
-00:02:42,098 --> 00:02:45,960
+00:02:42,064 --> 00:02:45,927
 Four hundred and thirty one of them don't even make a tenth of the
 
 45
-00:02:45,980 --> 00:02:50,313
+00:02:45,947 --> 00:02:50,280
 distance. One wrong muscle, and a world class athlete turns into a carpet.
 
 46
-00:02:52,433 --> 00:02:54,862
+00:02:52,400 --> 00:02:54,829
 You might ask why they don't simply grow.
 
 47
-00:02:54,882 --> 00:02:58,387
+00:02:54,849 --> 00:02:58,353
 In a famous older experiment, that's exactly what happened.
 
 48
-00:02:58,407 --> 00:03:00,537
+00:02:58,374 --> 00:03:00,504
 The creatures were supposed to walk.
 
 49
-00:03:00,557 --> 00:03:02,867
+00:03:00,524 --> 00:03:02,834
 Instead, they grew tall, and fell over.
 
 50
-00:03:02,887 --> 00:03:04,360
+00:03:02,854 --> 00:03:04,327
 Technically, that's fast.
 
 51
-00:03:04,700 --> 00:03:07,760
+00:03:04,667 --> 00:03:07,727
 My blobs had a size limit of two point four meters.
 
 52
-00:03:07,780 --> 00:03:11,867
+00:03:07,747 --> 00:03:11,834
 So I ran it again, twice, and allowed them to get forty meters tall.
 
 53
-00:03:11,887 --> 00:03:13,618
+00:03:11,854 --> 00:03:13,585
 They could have been a tower.
 
 54
-00:03:13,958 --> 00:03:16,318
+00:03:13,925 --> 00:03:16,284
 They stayed around two to three meters.
 
 55
-00:03:16,338 --> 00:03:20,162
+00:03:16,304 --> 00:03:20,128
 And they weren't faster. If a fox comes back every single time,
 
 56
-00:03:20,182 --> 00:03:22,480
+00:03:20,148 --> 00:03:22,447
 falling over is only a good idea once.
 
 57
-00:03:23,400 --> 00:03:26,757
+00:03:23,367 --> 00:03:26,724
 Now, was that just luck? I started three more worlds.
 
 58
-00:03:26,777 --> 00:03:29,624
+00:03:26,744 --> 00:03:29,591
 Same rules, same fox, different random blobs.
 
 59
-00:03:29,644 --> 00:03:34,594
+00:03:29,611 --> 00:03:34,561
 And in all four, something faster than Bolt showed up before generation fifty.
 
 60
-00:03:34,934 --> 00:03:39,329
+00:03:34,901 --> 00:03:39,296
 But look at them. World one drags itself forward like an angry tent.
 
 61
-00:03:39,349 --> 00:03:43,939
+00:03:39,316 --> 00:03:43,905
 World two bounces. World three needs eight points and nineteen muscles.
 
 62
-00:03:43,959 --> 00:03:48,613
+00:03:43,925 --> 00:03:48,580
 World four gallops. Four worlds, four different answers to the same fox.
 
 63
-00:03:49,533 --> 00:03:51,530
+00:03:49,500 --> 00:03:51,497
 So, obviously, they have to race.
 
 64
-00:03:51,550 --> 00:03:55,870
+00:03:51,517 --> 00:03:55,837
 Three hundred generations of evolution, twelve seconds, and one winner.
 
 65
-00:04:07,710 --> 00:04:10,258
+00:04:07,677 --> 00:04:10,224
 World two. Three hundred and six meters.
 
 66
-00:04:10,278 --> 00:04:14,751
+00:04:10,244 --> 00:04:14,718
 I repeated the race a thousand times, with slightly different starting
 
 67
-00:04:14,771 --> 00:04:17,447
+00:04:14,738 --> 00:04:17,413
 positions. World two won all one thousand.
 
 68
-00:04:18,367 --> 00:04:22,053
+00:04:18,333 --> 00:04:22,020
 So these are perfect runners. Then I put some logs on the track.
 
 69
-00:04:22,073 --> 00:04:24,081
+00:04:22,040 --> 00:04:24,047
 Forty centimeters high. That's all.
 
 70
-00:04:24,421 --> 00:04:27,725
+00:04:24,387 --> 00:04:27,692
 The champion of world one makes it about twelve meters.
 
 71
-00:04:27,745 --> 00:04:32,380
+00:04:27,712 --> 00:04:32,347
 Three hundred generations of training, and it is defeated by a piece of wood.
 
 72
-00:04:34,800 --> 00:04:36,423
+00:04:34,767 --> 00:04:36,389
 That's the thing about evolution.
 
 73
-00:04:36,443 --> 00:04:38,165
+00:04:36,409 --> 00:04:38,131
 It never made them good at running.
 
 74
-00:04:38,185 --> 00:04:39,857
+00:04:38,151 --> 00:04:39,824
 It made them good at running here.
 
 75
-00:04:40,197 --> 00:04:44,008
+00:04:40,164 --> 00:04:43,975
 So I gave them two hundred and fifty more generations, with logs.
 
 76
-00:04:44,028 --> 00:04:47,780
+00:04:43,995 --> 00:04:47,747
 World one went from twelve meters to one hundred and thirty one.
 
 77
-00:04:51,200 --> 00:04:53,521
+00:04:51,167 --> 00:04:53,488
 And who wins the race with logs? Let's see.
 
 78
-00:05:02,361 --> 00:05:05,080
+00:05:02,328 --> 00:05:05,047
 World two again. But not every time anymore.
 
 79
-00:05:05,100 --> 00:05:08,504
+00:05:05,067 --> 00:05:08,471
 It wins six hundred and eighty seven out of a thousand.
 
 80
-00:05:08,524 --> 00:05:12,613
+00:05:08,491 --> 00:05:12,580
 With logs, even the best runner sometimes lands on the wrong foot.
 
 81
-00:05:13,533 --> 00:05:15,736
+00:05:13,500 --> 00:05:15,703
 Next stop, the ice. Almost no grip.
 
 82
-00:05:15,756 --> 00:05:19,928
+00:05:15,723 --> 00:05:19,895
 Four new worlds, starting from zero, two hundred generations each.
 
 83
-00:05:20,268 --> 00:05:22,475
+00:05:20,235 --> 00:05:22,442
 And here, something strange happens.
 
 84
-00:05:22,495 --> 00:05:26,000
+00:05:22,462 --> 00:05:25,967
 On normal ground, every world ended at a different speed.
 
 85
-00:05:26,020 --> 00:05:28,474
+00:05:25,987 --> 00:05:28,441
 On ice, all four stop at the same place.
 
 86
-00:05:28,494 --> 00:05:32,494
+00:05:28,461 --> 00:05:32,461
 Somewhere between fifty three and fifty five meters. All of them.
 
 87
-00:05:32,834 --> 00:05:35,002
+00:05:32,801 --> 00:05:34,969
 Some have three points, one has seven.
 
 88
-00:05:35,022 --> 00:05:38,686
+00:05:34,989 --> 00:05:38,653
 It doesn't matter. The bodies are different, but the ice says no
 
 89
-00:05:38,706 --> 00:05:39,780
+00:05:38,673 --> 00:05:39,747
 at the same moment.
 
 90
-00:05:42,700 --> 00:05:44,583
+00:05:42,667 --> 00:05:44,550
 The Moon. One sixth of the gravity.
 
 91
-00:05:44,603 --> 00:05:46,051
+00:05:44,570 --> 00:05:46,018
 This should be easy, right?
 
 92
-00:05:47,391 --> 00:05:51,120
+00:05:47,358 --> 00:05:51,087
 In three out of four worlds, evolution finds the same trick.
 
 93
-00:05:51,140 --> 00:05:55,244
+00:05:51,107 --> 00:05:55,211
 Forget running. Jump. These blobs go more than fourteen meters up.
 
 94
-00:05:55,264 --> 00:05:57,056
+00:05:55,231 --> 00:05:57,023
 That's a five story building.
 
 95
-00:06:00,896 --> 00:06:03,387
+00:06:00,863 --> 00:06:03,353
 It looks amazing. And it is terribly slow.
 
 96
-00:06:03,407 --> 00:06:06,316
+00:06:03,373 --> 00:06:06,283
 The best one makes one hundred and twelve meters.
 
 97
-00:06:06,336 --> 00:06:09,006
+00:06:06,303 --> 00:06:08,973
 In the air, there is nothing to push against.
 
 98
-00:06:09,026 --> 00:06:12,413
+00:06:08,993 --> 00:06:12,380
 And they are in the air ninety eight percent of the time.
 
 99
-00:06:13,333 --> 00:06:16,978
+00:06:13,300 --> 00:06:16,945
 And then, Jupiter. The real one has no ground, so I built one.
 
 100
-00:06:16,998 --> 00:06:18,929
+00:06:16,965 --> 00:06:18,896
 Two and a half times our gravity.
 
 101
-00:06:18,949 --> 00:06:23,126
+00:06:18,916 --> 00:06:23,093
 Everything is heavy. I was sure this would be the slowest place of all.
 
 102
-00:06:24,466 --> 00:06:27,784
+00:06:24,433 --> 00:06:27,751
 It is the fastest. Three hundred and sixteen meters.
 
 103
-00:06:27,804 --> 00:06:29,838
+00:06:27,771 --> 00:06:29,804
 Ninety five kilometers per hour.
 
 104
-00:06:29,858 --> 00:06:34,780
+00:06:29,824 --> 00:06:34,747
 After the same number of generations, Jupiter beats Earth in all four worlds.
 
 105
-00:06:40,700 --> 00:06:44,390
+00:06:40,667 --> 00:06:44,357
 My first idea was grip. If you are heavier, your feet stick better.
 
 106
-00:06:44,410 --> 00:06:48,211
+00:06:44,377 --> 00:06:48,178
 So I went back to Earth, and gave them two and a half times the grip.
 
 107
-00:06:48,551 --> 00:06:51,407
+00:06:48,518 --> 00:06:51,374
 Nothing. On average, they were even a little slower.
 
 108
-00:06:51,427 --> 00:06:52,513
+00:06:51,394 --> 00:06:52,480
 My theory was wrong.
 
 109
-00:06:53,433 --> 00:06:57,241
+00:06:53,400 --> 00:06:57,178
 So I measured something else. How much time does a runner spend
 
 110
-00:06:57,261 --> 00:07:00,400
+00:06:57,198 --> 00:07:00,312
 in the air? On the Moon, up to ninety eight percent.
 
 111
-00:07:00,420 --> 00:07:03,376
-On Earth, about sixty. On Jupiter, as low as ten.
+00:07:00,332 --> 00:07:03,748
+On Earth, about sixty. On Jupiter, between ten and forty.
 
 112
-00:07:03,716 --> 00:07:07,152
-I think that's the answer. A muscle can only push you while you
+00:07:04,088 --> 00:07:06,403
+I think that's at least part of the answer.
 
 113
-00:07:07,172 --> 00:07:11,047
-touch the ground. And Jupiter puts you back on the ground, immediately.
+00:07:06,423 --> 00:07:09,335
+A muscle can only push you while you touch the ground.
 
 114
-00:07:11,967 --> 00:07:13,964
-Which leaves one last experiment.
+00:07:09,355 --> 00:07:12,213
+And Jupiter puts you back on the ground, immediately.
 
 115
-00:07:13,984 --> 00:07:18,121
-What if I just swap them? The fastest creature I have, from Jupiter,
+00:07:13,133 --> 00:07:15,131
+Which leaves one last experiment.
 
 116
-00:07:18,141 --> 00:07:20,566
-on Earth. It loses half of its distance.
+00:07:15,151 --> 00:07:19,287
+What if I just swap them? The fastest creature I have, from Jupiter,
 
 117
-00:07:20,906 --> 00:07:25,120
-Another one, from Jupiter's world three, makes it to minus one meter.
+00:07:19,307 --> 00:07:21,732
+on Earth. It loses half of its distance.
 
 118
-00:07:25,140 --> 00:07:26,838
-It mostly jumps up and down.
+00:07:22,072 --> 00:07:26,507
+Another one, from Jupiter's world three, runs fifteen meters forward.
 
 119
-00:07:28,678 --> 00:07:32,536
-And the Moon champion, the one with the beautiful fourteen meter
+00:07:26,527 --> 00:07:29,864
+Then it changes its mind, and runs all the way back.
 
 120
-00:07:32,555 --> 00:07:34,899
-jumps, on Earth. It runs eleven meters.
+00:07:29,884 --> 00:07:31,801
+Final result, minus one meter.
 
 121
-00:07:34,919 --> 00:07:36,413
-Directly towards the fox.
+00:07:34,641 --> 00:07:38,264
+And the Moon champion, the one with the beautiful fourteen meter
 
 122
-00:07:40,333 --> 00:07:44,245
-None of them got worse. They are exactly as good as they were yesterday.
+00:07:38,284 --> 00:07:42,134
+jumps, on Earth. It finishes eleven meters behind the starting line.
 
 123
-00:07:44,265 --> 00:07:46,156
-Only the world around them changed.
+00:07:42,154 --> 00:07:43,613
+Right in front of the fox.
 
 124
-00:07:46,496 --> 00:07:50,205
-So, next time you're bad at something, maybe you're not a slow blob.
+00:07:47,533 --> 00:07:51,445
+None of them got worse. They are exactly as good as they were yesterday.
 
 125
-00:07:50,225 --> 00:07:52,343
-Maybe you are just on the wrong planet.
+00:07:51,465 --> 00:07:53,356
+Only the world around them changed.
 
 126
-00:07:52,683 --> 00:07:54,483
-Which world should I send them to next?
+00:07:53,696 --> 00:07:57,405
+So, next time you're bad at something, maybe you're not a slow blob.
 
 127
-00:07:54,503 --> 00:07:56,863
+00:07:57,425 --> 00:07:59,543
+Maybe you are just on the wrong planet.
+
+128
+00:07:59,883 --> 00:08:01,683
+Which world should I send them to next?
+
+129
+00:08:01,703 --> 00:08:04,063
 Water? A staircase? Tell me, and I'll send the fox.

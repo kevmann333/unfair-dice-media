@@ -1,6 +1,6 @@
 I sent a fox after 1,000 random blobs. Again and again, for 300 generations. Nobody designed the fast ones, they evolved. Then I took evolution to the ice, to the Moon and to the gravity of Jupiter, and Jupiter did the opposite of what I expected.
 
-This is a real physics simulation: points, muscles, gravity, friction and a fox. No brain, no animation by hand. Every creature you see run, jump or fall on its face moves exactly the way it did in the simulation.
+This is a real physics simulation: points, muscles, gravity, friction and a fox. No brain, no animation by hand. Except for one reenacted scene (the tall creature that falls over), every creature you see run, jump or fall on its face moves exactly the way it did in the simulation.
 
 Chapters
 0:00 92 km/h without a brain
@@ -11,15 +11,15 @@ Chapters
 1:56 1,000 families become one
 2:16 Faster than Usain Bolt
 2:52 Why don't they just grow?
-3:23 Four worlds, four bodies
+3:22 Four worlds, four bodies
 3:49 The race
 4:17 The logs
 5:13 Ice
 5:42 The Moon
 6:12 Jupiter
 6:40 My theory was wrong
-7:11 Wrong planet
-7:39 Where next?
+7:12 Wrong planet
+7:47 Where next?
 
 How the simulation works
 A creature is 3 to 12 points connected by springs. Some springs are muscles: they shorten and stretch in a fixed rhythm (up to 3.2 times per second). Points feel gravity and friction and can't push each other apart. Each generation has 1,000 creatures. Everyone gets 12 seconds; a fox starts 6 meters behind at 0.5 m/s and catches whoever it reaches. The best 20 are copied unchanged, the rest are children of the better ones with 1 to 3 small random changes. If more than half escape, the fox becomes 4% faster. Bodies can't be bigger than 2.4 meters, except in the experiment without that limit.
