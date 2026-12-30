@@ -1,0 +1,739 @@
+1
+00:00:00,300 --> 00:00:02,616
+Snakes and Ladders has no decisions.
+
+2
+00:00:02,616 --> 00:00:03,243
+You roll,
+
+3
+00:00:03,243 --> 00:00:03,869
+you move,
+
+4
+00:00:03,869 --> 00:00:04,495
+you hope.
+
+5
+00:00:04,495 --> 00:00:05,873
+So it has to be fair,
+
+6
+00:00:05,873 --> 00:00:06,248
+right?
+
+7
+00:00:06,598 --> 00:00:08,611
+I played it ten million times.
+
+8
+00:00:08,611 --> 00:00:11,403
+The player who rolled first won more often.
+
+9
+00:00:12,203 --> 00:00:13,020
+Not by much.
+
+10
+00:00:13,020 --> 00:00:15,535
+But then I looked at eight other games,
+
+11
+00:00:15,535 --> 00:00:16,792
+and it got strange.
+
+12
+00:00:16,792 --> 00:00:17,798
+In one of them,
+
+13
+00:00:17,798 --> 00:00:20,438
+going first makes you more likely to lose.
+
+14
+00:00:20,788 --> 00:00:21,772
+And in another,
+
+15
+00:00:21,772 --> 00:00:23,002
+the better you get,
+
+16
+00:00:23,002 --> 00:00:24,785
+the fairer the game becomes.
+
+17
+00:00:24,785 --> 00:00:26,752
+Right up until you get perfect.
+
+18
+00:00:26,752 --> 00:00:28,167
+Then it is completely,
+
+19
+00:00:28,167 --> 00:00:29,274
+hopelessly rigged.
+
+20
+00:00:30,074 --> 00:00:31,741
+Here is how this works.
+
+21
+00:00:31,741 --> 00:00:37,647
+For each game I wrote a simulation where both players use exactly the same strategy.
+
+22
+00:00:37,647 --> 00:00:38,481
+Same brain,
+
+23
+00:00:38,481 --> 00:00:39,246
+same luck.
+
+24
+00:00:39,246 --> 00:00:41,608
+The only difference is who starts.
+
+25
+00:00:41,958 --> 00:00:45,425
+Then I threw out the draws and asked one question.
+
+26
+00:00:45,425 --> 00:00:47,260
+Of the games somebody won,
+
+27
+00:00:47,260 --> 00:00:50,319
+how many went to the player who moved first?
+
+28
+00:00:50,319 --> 00:00:51,883
+Fifty percent is fair.
+
+29
+00:00:51,883 --> 00:00:54,602
+Everything else is an unfair advantage,
+
+30
+00:00:54,602 --> 00:00:56,913
+handed out before the game begins.
+
+31
+00:00:57,713 --> 00:01:00,048
+Let's start with the gentle ones.
+
+32
+00:01:00,048 --> 00:01:01,421
+Snakes and Ladders.
+
+33
+00:01:01,421 --> 00:01:02,314
+Two players,
+
+34
+00:01:02,314 --> 00:01:02,932
+one die,
+
+35
+00:01:02,932 --> 00:01:04,442
+exact roll to finish.
+
+36
+00:01:04,442 --> 00:01:07,739
+The first player wins fifty point eight percent.
+
+37
+00:01:08,089 --> 00:01:10,098
+That tiny edge is just tempo.
+
+38
+00:01:10,098 --> 00:01:13,179
+If both of you would finish on the same turn,
+
+39
+00:01:13,179 --> 00:01:15,724
+the one who started gets there first.
+
+40
+00:01:15,724 --> 00:01:17,265
+Ties go to the starter.
+
+41
+00:01:18,065 --> 00:01:19,518
+So I tried to fix it.
+
+42
+00:01:19,518 --> 00:01:23,083
+I gave the second player a head start of two squares.
+
+43
+00:01:23,083 --> 00:01:24,272
+And it got worse.
+
+44
+00:01:24,272 --> 00:01:26,913
+The first player's edge almost doubled,
+
+45
+00:01:26,913 --> 00:01:28,497
+to fifty one point five.
+
+46
+00:01:28,847 --> 00:01:31,292
+Look at the board and you can see why.
+
+47
+00:01:31,292 --> 00:01:35,117
+There is a ladder on square one and a ladder on square four.
+
+48
+00:01:35,117 --> 00:01:36,434
+Start on square two,
+
+49
+00:01:36,434 --> 00:01:39,192
+and you can never land on the first ladder.
+
+50
+00:01:39,192 --> 00:01:40,822
+The head start was a trap.
+
+51
+00:01:41,622 --> 00:01:42,033
+Next,
+
+52
+00:01:42,033 --> 00:01:42,444
+Ludo.
+
+53
+00:01:42,444 --> 00:01:45,938
+I used a two player version with four pieces each,
+
+54
+00:01:45,938 --> 00:01:48,952
+where both sides capture whenever they can.
+
+55
+00:01:48,952 --> 00:01:51,897
+The starter wins fifty point nine percent.
+
+56
+00:01:51,897 --> 00:01:56,829
+A game that long gives you plenty of time to make up for one lost turn.
+
+57
+00:01:56,829 --> 00:01:59,295
+And plenty of time to be sent home,
+
+58
+00:01:59,295 --> 00:02:00,049
+repeatedly.
+
+59
+00:02:00,849 --> 00:02:01,612
+Battleship.
+
+60
+00:02:01,612 --> 00:02:04,473
+Both players hunt in a checkerboard pattern,
+
+61
+00:02:04,473 --> 00:02:06,316
+and when they hit something,
+
+62
+00:02:06,316 --> 00:02:07,779
+they search around it.
+
+63
+00:02:07,779 --> 00:02:08,669
+First player,
+
+64
+00:02:08,669 --> 00:02:10,449
+fifty one point six percent.
+
+65
+00:02:10,799 --> 00:02:12,564
+But here the fix is free.
+
+66
+00:02:12,564 --> 00:02:14,804
+In about three percent of games,
+
+67
+00:02:14,804 --> 00:02:18,469
+both players needed exactly the same number of shots.
+
+68
+00:02:18,469 --> 00:02:21,524
+So let the second player take one last shot.
+
+69
+00:02:21,524 --> 00:02:22,949
+If they also finish,
+
+70
+00:02:22,949 --> 00:02:24,035
+call it a draw.
+
+71
+00:02:24,035 --> 00:02:26,479
+The advantage disappears completely.
+
+72
+00:02:27,279 --> 00:02:28,904
+Now it starts to hurt.
+
+73
+00:02:28,904 --> 00:02:29,823
+This is Pig,
+
+74
+00:02:29,823 --> 00:02:31,731
+a dice game with one rule.
+
+75
+00:02:31,731 --> 00:02:34,346
+Keep rolling and add up your points,
+
+76
+00:02:34,346 --> 00:02:35,476
+but roll a one,
+
+77
+00:02:35,476 --> 00:02:38,303
+and you lose everything from that turn.
+
+78
+00:02:38,303 --> 00:02:40,140
+First to one hundred wins.
+
+79
+00:02:40,490 --> 00:02:42,849
+With both players banking at twenty,
+
+80
+00:02:42,849 --> 00:02:45,974
+the starter wins fifty three and a half percent.
+
+81
+00:02:45,974 --> 00:02:46,866
+Pig is short,
+
+82
+00:02:46,866 --> 00:02:49,225
+and every single turn is worth a lot.
+
+83
+00:02:50,025 --> 00:02:52,776
+I tested head starts for the second player.
+
+84
+00:02:52,776 --> 00:02:54,777
+Six points is not quite enough.
+
+85
+00:02:54,777 --> 00:02:56,403
+Eight points is too many.
+
+86
+00:02:56,403 --> 00:02:58,154
+So if you play Pig at home,
+
+87
+00:02:58,154 --> 00:03:00,468
+give the second player seven points,
+
+88
+00:03:00,468 --> 00:03:02,468
+and you have a nearly fair game.
+
+89
+00:03:03,268 --> 00:03:05,789
+For chess I did not need a simulation,
+
+90
+00:03:05,789 --> 00:03:08,763
+because people have already played the games.
+
+91
+00:03:08,763 --> 00:03:13,417
+In a database of about seven hundred and forty thousand recorded games,
+
+92
+00:03:13,417 --> 00:03:16,455
+White scored fifty five percent of the points.
+
+93
+00:03:16,455 --> 00:03:18,265
+That counts a draw as half,
+
+94
+00:03:18,265 --> 00:03:20,915
+so it is not quite the same measurement,
+
+95
+00:03:20,915 --> 00:03:22,596
+but the message is clear.
+
+96
+00:03:22,596 --> 00:03:23,760
+One move matters,
+
+97
+00:03:23,760 --> 00:03:24,794
+even to experts.
+
+98
+00:03:25,594 --> 00:03:28,164
+Which brings us to the odd one out.
+
+99
+00:03:28,164 --> 00:03:28,806
+Othello,
+
+100
+00:03:28,806 --> 00:03:30,377
+also sold as Reversi.
+
+101
+00:03:30,377 --> 00:03:33,304
+Both players grab corners when they can,
+
+102
+00:03:33,304 --> 00:03:36,516
+and otherwise flip as many discs as possible.
+
+103
+00:03:36,866 --> 00:03:37,265
+Here,
+
+104
+00:03:37,265 --> 00:03:41,252
+the first player wins only forty eight point three percent.
+
+105
+00:03:41,252 --> 00:03:43,245
+Going first is a disadvantage.
+
+106
+00:03:43,595 --> 00:03:46,542
+My best explanation is the end of the game.
+
+107
+00:03:46,542 --> 00:03:48,887
+The board has sixty empty squares.
+
+108
+00:03:48,887 --> 00:03:50,428
+If nobody has to pass,
+
+109
+00:03:50,428 --> 00:03:53,844
+the second player always makes the very last move,
+
+110
+00:03:53,844 --> 00:03:56,725
+and those discs can never be flipped back.
+
+111
+00:03:56,725 --> 00:03:57,529
+In Othello,
+
+112
+00:03:57,529 --> 00:03:59,605
+you don't want the first word.
+
+113
+00:03:59,605 --> 00:04:01,079
+You want the last one.
+
+114
+00:04:01,879 --> 00:04:03,644
+Back to the unfair side,
+
+115
+00:04:03,644 --> 00:04:04,632
+with Mancala.
+
+116
+00:04:04,632 --> 00:04:05,338
+Six pits,
+
+117
+00:04:05,338 --> 00:04:06,538
+four seeds each.
+
+118
+00:04:06,538 --> 00:04:09,573
+If your last seed lands in your own store,
+
+119
+00:04:09,573 --> 00:04:10,562
+you go again.
+
+120
+00:04:10,562 --> 00:04:13,950
+Two players who move at random are almost even.
+
+121
+00:04:13,950 --> 00:04:17,126
+The starter gets fifty one point six percent.
+
+122
+00:04:17,476 --> 00:04:20,457
+But teach both of them to take the extra turns,
+
+123
+00:04:20,457 --> 00:04:23,003
+and it jumps to fifty eight point three.
+
+124
+00:04:23,003 --> 00:04:28,591
+The starter can take the first extra turn before the other player has even touched a seed.
+
+125
+00:04:29,391 --> 00:04:31,314
+And then there is the classic,
+
+126
+00:04:31,314 --> 00:04:32,121
+Tic Tac Toe.
+
+127
+00:04:32,121 --> 00:04:32,989
+Nine squares.
+
+128
+00:04:32,989 --> 00:04:34,912
+The starter gets five of them,
+
+129
+00:04:34,912 --> 00:04:36,835
+and the other player gets four.
+
+130
+00:04:37,185 --> 00:04:40,775
+I gave both players the habits of a distracted human.
+
+131
+00:04:40,775 --> 00:04:41,839
+Win if you can,
+
+132
+00:04:41,839 --> 00:04:43,102
+block if you must,
+
+133
+00:04:43,102 --> 00:04:44,763
+otherwise pick anything.
+
+134
+00:04:44,763 --> 00:04:46,691
+Half of the games are draws.
+
+135
+00:04:46,691 --> 00:04:47,555
+Of the rest,
+
+136
+00:04:47,555 --> 00:04:50,015
+the starter wins sixty four percent.
+
+137
+00:04:50,015 --> 00:04:51,610
+Almost two out of three.
+
+138
+00:04:52,410 --> 00:04:53,959
+So that is the ranking.
+
+139
+00:04:53,959 --> 00:04:55,572
+But I left one game out,
+
+140
+00:04:55,572 --> 00:04:57,959
+because it does not have one number.
+
+141
+00:04:57,959 --> 00:04:58,991
+It has a curve.
+
+142
+00:04:58,991 --> 00:04:59,830
+Connect Four.
+
+143
+00:05:00,629 --> 00:05:04,081
+I started with players who only see one move ahead.
+
+144
+00:05:04,081 --> 00:05:05,542
+They win if they can,
+
+145
+00:05:05,542 --> 00:05:06,670
+and that is all.
+
+146
+00:05:06,670 --> 00:05:08,993
+The starter wins sixty two percent.
+
+147
+00:05:09,343 --> 00:05:12,524
+Then I let both players look two moves ahead.
+
+148
+00:05:12,524 --> 00:05:14,115
+Fifty three point six.
+
+149
+00:05:14,115 --> 00:05:15,359
+Four moves ahead,
+
+150
+00:05:15,359 --> 00:05:16,950
+fifty one point three.
+
+151
+00:05:16,950 --> 00:05:18,125
+Six moves ahead,
+
+152
+00:05:18,125 --> 00:05:19,301
+fifty point one.
+
+153
+00:05:19,301 --> 00:05:24,211
+In that last test the difference was too small to tell apart from luck.
+
+154
+00:05:24,561 --> 00:05:26,487
+So the lesson seems obvious.
+
+155
+00:05:26,487 --> 00:05:27,284
+Get better,
+
+156
+00:05:27,284 --> 00:05:29,077
+and the game becomes fair.
+
+157
+00:05:29,077 --> 00:05:31,601
+Good players cancel out the advantage.
+
+158
+00:05:32,401 --> 00:05:35,954
+Except we know what happens at the end of this curve.
+
+159
+00:05:35,954 --> 00:05:39,244
+Connect Four was solved in nineteen eighty eight.
+
+160
+00:05:39,244 --> 00:05:40,495
+With perfect play,
+
+161
+00:05:40,495 --> 00:05:42,469
+the first player always wins.
+
+162
+00:05:42,469 --> 00:05:43,719
+Not sixty percent.
+
+163
+00:05:43,719 --> 00:05:44,509
+One hundred.
+
+164
+00:05:44,859 --> 00:05:48,061
+My players got smart enough to stop losing quickly,
+
+165
+00:05:48,061 --> 00:05:52,555
+but not smart enough to see the plan that has been there since move one.
+
+166
+00:05:52,555 --> 00:05:54,095
+The game was never fair.
+
+167
+00:05:54,095 --> 00:05:56,742
+They just could not see that it was rigged.
+
+168
+00:05:57,542 --> 00:05:57,823
+So,
+
+169
+00:05:57,823 --> 00:05:59,296
+should you go first?
+
+170
+00:05:59,296 --> 00:06:00,137
+In Othello,
+
+171
+00:06:00,137 --> 00:06:01,119
+probably not.
+
+172
+00:06:01,119 --> 00:06:02,732
+In Snakes and Ladders,
+
+173
+00:06:02,732 --> 00:06:04,274
+don't bother arguing.
+
+174
+00:06:04,274 --> 00:06:06,168
+In Tic Tac Toe or Mancala,
+
+175
+00:06:06,168 --> 00:06:06,799
+take it,
+
+176
+00:06:06,799 --> 00:06:07,921
+and say nothing.
+
+177
+00:06:08,271 --> 00:06:10,528
+And if you want a fair game night,
+
+178
+00:06:10,528 --> 00:06:12,656
+the best fix is also the oldest.
+
+179
+00:06:12,656 --> 00:06:13,430
+Play twice,
+
+180
+00:06:13,430 --> 00:06:14,720
+and swap who starts.
+
+181
+00:06:15,520 --> 00:06:18,563
+These numbers depend on how my players think,
+
+182
+00:06:18,563 --> 00:06:21,804
+and all the rules I used are in the description.
+
+183
+00:06:21,804 --> 00:06:25,772
+If your family has a house rule that you suspect is unfair,
+
+184
+00:06:25,772 --> 00:06:27,492
+write it in the comments.
+
+185
+00:06:27,492 --> 00:06:29,344
+I will put it on trial next.
