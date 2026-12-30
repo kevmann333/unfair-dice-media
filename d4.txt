@@ -1,0 +1,38 @@
+I sent a fox after 1,000 random blobs. Again and again, for 300 generations. Nobody designed the fast ones, they evolved. Then I took evolution to the ice, to the Moon and to the gravity of Jupiter, and Jupiter did the opposite of what I expected.
+
+This is a real physics simulation: points, muscles, gravity, friction and a fox. No brain, no animation by hand. Every creature you see run, jump or fall on its face moves exactly the way it did in the simulation.
+
+Chapters
+0:00 92 km/h without a brain
+0:27 How to build a blob
+0:45 Generation 0
+1:19 The rule
+1:35 They learn to walk
+1:56 1,000 families become one
+2:16 Faster than Usain Bolt
+2:52 Why don't they just grow?
+3:23 Four worlds, four bodies
+3:49 The race
+4:17 The logs
+5:13 Ice
+5:42 The Moon
+6:12 Jupiter
+6:40 My theory was wrong
+7:11 Wrong planet
+7:39 Where next?
+
+How the simulation works
+A creature is 3 to 12 points connected by springs. Some springs are muscles: they shorten and stretch in a fixed rhythm (up to 3.2 times per second). Points feel gravity and friction and can't push each other apart. Each generation has 1,000 creatures. Everyone gets 12 seconds; a fox starts 6 meters behind at 0.5 m/s and catches whoever it reaches. The best 20 are copied unchanged, the rest are children of the better ones with 1 to 3 small random changes. If more than half escape, the fox becomes 4% faster. Bodies can't be bigger than 2.4 meters, except in the experiment without that limit.
+Runs: four worlds on Earth (300 generations), the same four with 40 cm logs (250 more), and four worlds each on ice (8% of the grip), with Moon gravity (1.62 m/s²), with Jupiter gravity (24.8 m/s²) and with 2.5 times the grip (200 generations each). Distances are averages from a standing start: 306 m in 12 s is 92 km/h.
+Earth vs. Jupiter is compared after 200 generations: 212, 273, 236 and 212 m against 316, 294, 242 and 227 m. Four pairs is a small sample, and the "time in the air" explanation is my best guess, not a proof. The scene with the tall creature that falls over is a reenactment.
+The muscles are much stronger than real ones, so please don't use this to train for the Olympics.
+
+Sources (checked December 2026)
+Creatures that grew tall and fell over: Lehman et al., The Surprising Creativity of Digital Evolution, https://arxiv.org/abs/1803.03453
+Usain Bolt: 100 m in 9.58 s (Berlin 2009), 37.6 km/h on average
+
+Simulation, animation, script and music are my own. The narration is a synthetic voice.
+
+Watch next: I Taught Rabbits to Warn Each Other. Then One Learned to Lie. https://youtu.be/B1B12pjm-fI
+
+#evolution #simulation
