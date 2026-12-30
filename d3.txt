@@ -1,0 +1,38 @@
+I gave 1,200 simulated rabbits one simple skill: warning each other about foxes. Then one of them screamed "fox" when there was no fox, everyone ran away, and it had the whole lunch to itself. A few hundred years later, every rabbit on the island was a liar.
+
+So I tried to fix it, with a memory, with a punishment, and finally with twelve honest rabbits.
+
+This is a real simulation, not a script: nobody tells the rabbits to lie. Rabbits that eat more have more babies, and that is enough.
+
+Chapters
+0:00 The first liar
+0:21 One island, 1,200 rabbits
+0:40 Three numbers per rabbit
+1:02 Year 10: the first false alarms
+1:22 Why they keep believing
+1:40 Year 500: everybody lies
+1:56 Trust collapses
+2:25 The lies stop, the trust stays dead
+2:54 The real bird that does this
+3:26 Island 2: memory
+3:49 Island 3: no lunch for liars
+4:06 All three islands compared
+4:20 Repairing the broken island
+4:42 Twelve honest rabbits
+5:13 What it took
+
+How the model works
+1,200 rabbits live in 100 families of 12. One step is one year, with 20 meals. At 3 in 10 meals a fox appears. Each rabbit spots it in time with a 10% chance, warns or stays silent, and the others run or don't. If someone is still on the grass, the fox catches one 8 times out of 10. A rabbit that warns gets caught itself 2% of the time. Rabbits that stay share the grass, up to 2.5 portions each. Parents are chosen by how much they ate, mostly from the same family (5% come from elsewhere). Each rabbit inherits three numbers (warning, believing, screaming at nothing) with small random changes. Honest mistakes happen in 0.3% of meals. "Liar" means a rabbit that screams at nothing in more than 5% of meals.
+Rule on island 2: after two false alarms, the family ignores that rabbit for the rest of the year. Rule on island 3: it also gets no grass for the rest of the year.
+Each island ran eight times for 3,000 years. The repair experiments ran ten times each, for 700 years. "Recovered" means that more than 90% believe a warning at the end. I also tried 24, 36, 60 and 120 honest rabbits: 39 of those 40 runs recovered, and the last one was at 79%.
+I chose these rules and numbers. It is a thought experiment you can watch, not evidence about real rabbits or people.
+
+Sources (checked December 2026)
+Fork-tailed drongos: Flower, Gribble and Ridley 2014, Science, summary: https://www.nationalgeographic.com/science/article/the-bird-that-cries-wolf-changes-its-lies
+Earlier study: https://pmc.ncbi.nlm.nih.gov/articles/PMC3081750
+
+Simulation, animation, script and music are my own. The narration is a synthetic voice.
+
+Watch next: I Split Rabbits on 2 Islands for 1,000,000 Years https://youtu.be/jR2_qv5Vz0o
+
+#evolution #simulation

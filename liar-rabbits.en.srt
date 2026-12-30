@@ -1,0 +1,407 @@
+1
+00:00:00,150 --> 00:00:02,895
+This rabbit just screamed that there is a fox.
+
+2
+00:00:02,915 --> 00:00:03,977
+So everybody runs.
+
+3
+00:00:04,317 --> 00:00:06,480
+There is no fox. It just wanted the grass.
+
+4
+00:00:07,150 --> 00:00:09,635
+It's one of the first liars on this island.
+
+5
+00:00:09,655 --> 00:00:13,539
+In fifteen hundred years, almost nobody here will believe a warning
+
+6
+00:00:13,559 --> 00:00:17,093
+anymore. Not even when the fox is standing right behind them.
+
+7
+00:00:17,433 --> 00:00:20,521
+And then I'll try to fix it. Which turned out to be a lot harder
+
+8
+00:00:20,541 --> 00:00:21,347
+than breaking it.
+
+9
+00:00:22,267 --> 00:00:26,356
+Here is the island. One hundred families, twelve rabbits in each.
+
+10
+00:00:26,376 --> 00:00:29,202
+And foxes, who drop by without an invitation.
+
+11
+00:00:29,542 --> 00:00:33,529
+When a fox shows up, a rabbit has a one in ten chance of spotting
+
+12
+00:00:33,549 --> 00:00:35,687
+it in time. Alone, that's terrible.
+
+13
+00:00:35,707 --> 00:00:39,880
+But if just one of the twelve sees it and screams, everyone can run.
+
+14
+00:00:40,800 --> 00:00:43,287
+Every rabbit is born with three numbers.
+
+15
+00:00:43,307 --> 00:00:47,235
+How often it warns the others. How often it believes a warning.
+
+16
+00:00:47,255 --> 00:00:50,181
+And how often it screams when nothing is there.
+
+17
+00:00:50,201 --> 00:00:52,876
+In year zero, that last one is set to zero.
+
+18
+00:00:53,216 --> 00:00:55,543
+Rabbits who eat more have more babies.
+
+19
+00:00:55,563 --> 00:00:58,878
+Babies copy their parents, with small random mistakes.
+
+20
+00:00:58,898 --> 00:01:02,213
+That is the whole game. Nobody ever tells them to lie.
+
+21
+00:01:03,133 --> 00:01:07,182
+Year ten. About one rabbit in nine now has a small urge to scream
+
+22
+00:01:07,202 --> 00:01:09,184
+at nothing. I painted those red.
+
+23
+00:01:09,524 --> 00:01:11,808
+And look what happens when one does it.
+
+24
+00:01:11,828 --> 00:01:13,876
+The others run. The grass is empty.
+
+25
+00:01:13,896 --> 00:01:16,711
+And the liar eats up to two and a half portions.
+
+26
+00:01:17,051 --> 00:01:20,210
+That's all it takes. A bit more food, a few more babies.
+
+27
+00:01:20,230 --> 00:01:21,913
+And babies who like to scream.
+
+28
+00:01:22,833 --> 00:01:26,118
+By year one hundred, more than half of all alarms are false.
+
+29
+00:01:26,138 --> 00:01:28,872
+So you would expect the rabbits to stop listening.
+
+30
+00:01:29,212 --> 00:01:33,117
+They do the opposite. Trust goes up, from eighty percent to ninety one.
+
+31
+00:01:33,457 --> 00:01:35,864
+Because the two mistakes don't cost the same.
+
+32
+00:01:35,884 --> 00:01:38,128
+If you believe a lie, you lose your lunch.
+
+33
+00:01:38,148 --> 00:01:40,447
+If you ignore the truth, you are the lunch.
+
+34
+00:01:41,367 --> 00:01:44,121
+And that is exactly what makes lying so good.
+
+35
+00:01:44,141 --> 00:01:47,265
+Year three hundred. Eight in ten rabbits are liars.
+
+36
+00:01:47,285 --> 00:01:49,176
+Year five hundred. All of them.
+
+37
+00:01:49,516 --> 00:01:51,947
+They now scream at nine out of ten meals.
+
+38
+00:01:51,967 --> 00:01:56,013
+The whole island is shouting fox, all day long, with its mouth full.
+
+39
+00:01:56,933 --> 00:01:59,571
+And at that point, a warning is just noise.
+
+40
+00:01:59,591 --> 00:02:03,589
+In year one thousand, only thirty nine percent still believe one.
+
+41
+00:02:03,609 --> 00:02:05,937
+In year fifteen hundred, five percent.
+
+42
+00:02:06,277 --> 00:02:08,331
+The foxes have never had it so good.
+
+43
+00:02:08,351 --> 00:02:12,306
+In the early years, they caught about four hundred and thirty rabbits
+
+44
+00:02:12,326 --> 00:02:15,878
+a year. Around year one thousand, it's five hundred and sixty.
+
+45
+00:02:16,218 --> 00:02:19,895
+I ran this island eight times. Trust collapsed eight times.
+
+46
+00:02:19,915 --> 00:02:22,527
+The fastest took about five hundred years.
+
+47
+00:02:22,547 --> 00:02:25,347
+The slowest, about sixteen hundred and fifty.
+
+48
+00:02:26,267 --> 00:02:29,253
+But then something happened that I did not expect.
+
+49
+00:02:29,273 --> 00:02:31,658
+When nobody listens, lying stops paying.
+
+50
+00:02:31,678 --> 00:02:33,522
+So the lies start to disappear.
+
+51
+00:02:33,862 --> 00:02:37,703
+By year two thousand, they are down from nine out of ten meals to
+
+52
+00:02:37,723 --> 00:02:40,851
+about one in eight. The island is almost quiet again.
+
+53
+00:02:41,191 --> 00:02:45,131
+And trust does not come back. I waited another thousand years.
+
+54
+00:02:45,151 --> 00:02:49,220
+A few lies are enough to rob everyone who believes, so believing
+
+55
+00:02:49,240 --> 00:02:53,947
+never gets started again. The liars nearly stopped, and still nobody runs.
+
+56
+00:02:54,867 --> 00:02:58,853
+If you think animals don't do this, meet the fork tailed drongo,
+
+57
+00:02:58,873 --> 00:03:01,482
+a small black bird in the Kalahari desert.
+
+58
+00:03:01,502 --> 00:03:05,300
+When a real predator comes, it warns everybody. Very helpful.
+
+59
+00:03:05,640 --> 00:03:09,641
+But when a meerkat has just caught something tasty, the drongo screams
+
+60
+00:03:09,661 --> 00:03:12,571
+too. The meerkat runs, and the bird picks up lunch.
+
+61
+00:03:12,591 --> 00:03:16,650
+Researchers found that about a quarter of its food is stolen like this.
+
+62
+00:03:16,990 --> 00:03:20,727
+And when its victims stop falling for it, it simply changes the
+
+63
+00:03:20,747 --> 00:03:23,888
+scream. They counted fifty one different alarm calls.
+
+64
+00:03:23,908 --> 00:03:26,213
+Many of them copied from other animals.
+
+65
+00:03:27,133 --> 00:03:30,912
+So, second island. Same rabbits, same foxes, one new rule.
+
+66
+00:03:30,932 --> 00:03:35,104
+The rabbits get a memory. Two false alarms in one year, and your
+
+67
+00:03:35,124 --> 00:03:37,396
+family ignores you until next year.
+
+68
+00:03:37,736 --> 00:03:41,912
+It works. Sort of. Three thousand years later, trust is still above
+
+69
+00:03:41,932 --> 00:03:45,106
+ninety percent. But three in ten rabbits are liars.
+
+70
+00:03:45,126 --> 00:03:48,613
+Because two free lies a year are still two free lunches.
+
+71
+00:03:49,533 --> 00:03:53,371
+Third island. Same rule, but now, if you get caught twice, you also
+
+72
+00:03:53,391 --> 00:03:56,479
+lose your place on the grass for the rest of the year.
+
+73
+00:03:56,819 --> 00:03:59,107
+Now only about one in ten is a liar.
+
+74
+00:03:59,127 --> 00:04:03,337
+And it isn't perfectly fair. Honest rabbits make mistakes too, and
+
+75
+00:04:03,357 --> 00:04:06,413
+every now and then, an innocent one goes hungry.
+
+76
+00:04:07,333 --> 00:04:10,033
+Side by side, after three thousand years.
+
+77
+00:04:10,053 --> 00:04:14,675
+No rules, six percent trust. With a memory, or with a real punishment,
+
+78
+00:04:14,695 --> 00:04:18,986
+about ninety four. And the foxes catch about ninety rabbits less,
+
+79
+00:04:19,006 --> 00:04:20,180
+every single year.
+
+80
+00:04:21,100 --> 00:04:24,922
+But that was the easy version. Those two islands had their rule
+
+81
+00:04:24,942 --> 00:04:27,361
+from day one. What about the broken one?
+
+82
+00:04:27,381 --> 00:04:30,106
+Year two thousand. Trust is at seven percent.
+
+83
+00:04:30,126 --> 00:04:32,301
+And now I hand them the strict rule.
+
+84
+00:04:32,641 --> 00:04:36,612
+The lies almost vanish. And one thousand years later, only fifteen
+
+85
+00:04:36,632 --> 00:04:39,878
+percent believe a warning. The rule stopped the lying.
+
+86
+00:04:39,898 --> 00:04:41,813
+It did not bring back the trust.
+
+87
+00:04:42,733 --> 00:04:46,333
+So I went back to year two thousand and changed one more thing.
+
+88
+00:04:46,353 --> 00:04:49,953
+I swapped twelve of the twelve hundred rabbits for honest ones,
+
+89
+00:04:49,973 --> 00:04:53,113
+who still believe a warning. One percent of the island.
+
+90
+00:04:54,033 --> 00:04:57,663
+Then I ran every version ten times, for seven hundred years.
+
+91
+00:04:57,683 --> 00:05:00,947
+With the rule alone, six islands out of ten recovered.
+
+92
+00:05:00,967 --> 00:05:04,414
+With the rule, and twelve honest rabbits, ten out of ten.
+
+93
+00:05:04,754 --> 00:05:07,130
+So maybe you only need the honest ones?
+
+94
+00:05:07,150 --> 00:05:10,508
+I removed the rule, and made half of the island honest.
+
+95
+00:05:10,528 --> 00:05:12,780
+Six hundred rabbits. Zero out of ten.
+
+96
+00:05:13,700 --> 00:05:16,194
+Honest rabbits without a rule get robbed.
+
+97
+00:05:16,214 --> 00:05:19,198
+A rule without honest rabbits might wait forever.
+
+98
+00:05:19,218 --> 00:05:21,957
+You need both. But you need surprisingly few.
+
+99
+00:05:22,297 --> 00:05:25,887
+These are my rules, on my island, so this doesn't prove anything
+
+100
+00:05:25,907 --> 00:05:29,441
+about people. But I would love to know what it reminded you of.
+
+101
+00:05:29,781 --> 00:05:32,983
+And if you want to see what a million years on an island does to
+
+102
+00:05:33,003 --> 00:05:34,997
+a rabbit's body, that one is right here.
