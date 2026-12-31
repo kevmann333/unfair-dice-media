@@ -4,7 +4,7 @@ This is a real physics simulation: points, muscles, gravity, friction and a fox.
 
 Chapters
 0:00 92 km/h without a brain
-0:27 How to build a blob
+0:28 How to build a blob
 0:46 Generation 0
 1:20 The rule
 1:36 They learn to walk
