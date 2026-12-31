@@ -13,34 +13,34 @@ Chapters
 2:29 Ludo
 2:43 Mancala
 2:55 Connect Four
-3:03 Battleship
-3:24 Yahtzee
-3:47 Chess
-4:21 Tic Tac Toe
-4:43 The whole list
-4:59 One sentence per game
-5:13 Pig, solved
-5:41 Uno and Monopoly
-6:48 The plan that backfires
-7:07 Two numbers per game
+3:07 Battleship
+3:28 Yahtzee
+3:51 Chess
+4:25 Tic Tac Toe
+4:47 The whole list
+5:01 One sentence per game
+5:15 Pig, one sentence
+5:43 Uno and Monopoly
+6:50 The plan that backfires
+7:08 Two numbers per game
 
 How it was tested
 Mango picks uniformly at random among the legal choices. Players alternate who goes first. "Win" means a win for Mango; draws are counted separately.
 Win rate without / with one sentence (games played without a sentence):
-Snakes and Ladders 50.0 % (12 million)
+Snakes and Ladders 50.0 %, no choices, so no sentence (12 million)
 Rock Paper Scissors, first to 3: 50.0 % / 24.7 % (12 million)
 Uno, 2 players, one round: 38.2 % / 48.9 % (6 million)
 Monopoly, 2 players, no trades or auctions, stopped after 2,000 turns: 18.7 % / 39.0 %, unfinished 7.2 % / 14.3 % (1.2 million)
 Pig: 9.6 % / 50.0 % (12 million)
 Ludo, 2 players: 9.4 % / 18.3 % (3 million)
-Mancala (Kalah, 4 stones): 0.46 % (180,000)
+Mancala (Kalah, 4 stones): 0.46 % / 2.6 % (180,000)
 Connect Four: 0.21 % / 2.95 % (120,000)
 Battleship: 0.0025 % / 8.7 % (120,000)
 Yahtzee, higher score wins: 0.0003 % / 5.6 % (600,000)
 Chess: 0 wins, 7 draws in 10,000 games / 0 wins, 3 draws in 2,000 games
 Tic Tac Toe: 0 wins, 6.3 % draws / 0 wins, 45.8 % draws (6 million)
 
-Otto is strong, not perfect. Tic Tac Toe is played perfectly. Chess is Stockfish with 2,000 positions per move. Connect Four and Mancala look a few moves ahead. In Pig he stops at 20, in Battleship he shoots where a ship is most likely, in Yahtzee he aims for a high expected score, in Ludo, Uno and Monopoly he follows good rules of thumb. In Rock Paper Scissors he counts what usually followed the last two throws. A stronger Otto would push some numbers down a little.
+Otto is strong, not perfect. Tic Tac Toe is played perfectly. Chess is Stockfish with 2,000 positions per move. Connect Four and Mancala look a few moves ahead. In Pig he stops at 20 (very close to the best possible play, not quite there), in Battleship he shoots where a ship is most likely, in Yahtzee he aims for a high expected score, in Ludo, Uno and Monopoly he follows good rules of thumb. In Rock Paper Scissors he counts what usually followed the last two throws; an Otto who knew the "never twice" rule could do even better. A stronger Otto would push some numbers down a little.
 
 The game names belong to their owners. This video is not connected to or endorsed by any of them. All boards and figures are my own designs.
 
