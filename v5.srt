@@ -1,0 +1,551 @@
+1
+00:00:00,150 --> 00:00:02,325
+This is Noodle. And this is Ramen.
+
+2
+00:00:02,345 --> 00:00:05,101
+Same family, same body, same clumsy wiggle.
+
+3
+00:00:05,441 --> 00:00:08,987
+I put Noodle's half of the family on an island made of sand.
+
+4
+00:00:09,007 --> 00:00:13,147
+And Ramen's half in a lagoon. Then I waited three hundred generations.
+
+5
+00:00:14,067 --> 00:00:16,178
+One of them forgot how to go straight.
+
+6
+00:00:16,198 --> 00:00:19,487
+The other one grew something nobody in the family ever had.
+
+7
+00:00:19,827 --> 00:00:22,703
+And then I put them back together, to see one thing.
+
+8
+00:00:22,723 --> 00:00:26,880
+Are they still one family? The answer was yes, and then, very suddenly, no.
+
+9
+00:00:28,400 --> 00:00:31,394
+This is home. Green grass, four hundred snakes.
+
+10
+00:00:31,414 --> 00:00:33,638
+A snake is basically one long wave.
+
+11
+00:00:33,658 --> 00:00:37,806
+The muscles bend it left and right, the scales grip sideways, and
+
+12
+00:00:37,826 --> 00:00:39,537
+the wave pushes it forward.
+
+13
+00:00:39,877 --> 00:00:42,821
+In ten seconds, that's about six and a half meters.
+
+14
+00:00:42,841 --> 00:00:44,913
+Not bad, for something without legs.
+
+15
+00:00:47,433 --> 00:00:51,034
+I didn't animate any of this. Every snake has ten numbers.
+
+16
+00:00:51,054 --> 00:00:53,719
+How far it bends. How fast. How long it is.
+
+17
+00:00:53,739 --> 00:00:56,778
+Whether it lifts its belly. Whether it has a fin.
+
+18
+00:00:57,118 --> 00:01:00,970
+The computer works out the friction on twenty four pieces of its
+
+19
+00:01:00,990 --> 00:01:02,906
+body, and that is what moves it.
+
+20
+00:01:02,926 --> 00:01:05,387
+The snakes that get far have more babies.
+
+21
+00:01:05,407 --> 00:01:09,380
+And every baby is a mix of two parents, plus a few small mistakes.
+
+22
+00:01:10,300 --> 00:01:13,393
+Now I copy the family. Four hundred for the sand.
+
+23
+00:01:13,413 --> 00:01:15,679
+The same four hundred for the water.
+
+24
+00:01:15,699 --> 00:01:17,013
+And nobody can cross.
+
+25
+00:01:17,933 --> 00:01:21,723
+Noodle, this is sand. Loose sand just slides away when you push
+
+26
+00:01:21,743 --> 00:01:25,230
+against it. So here is all that wiggling, for ten seconds.
+
+27
+00:01:25,570 --> 00:01:28,080
+One point two meters. That is one Noodle.
+
+28
+00:01:30,600 --> 00:01:33,447
+Ramen, this is water. Three point three meters.
+
+29
+00:01:33,467 --> 00:01:36,313
+It looks like a shoelace that fell into a pool.
+
+30
+00:01:39,433 --> 00:01:43,180
+After ten generations, you'd have a hard time telling them apart.
+
+31
+00:01:44,100 --> 00:01:47,580
+But around generation thirty, something odd starts to happen on
+
+32
+00:01:47,600 --> 00:01:51,525
+the sand. The snakes begin to lift parts of their belly off the ground.
+
+33
+00:01:51,865 --> 00:01:55,700
+That sounds useless. But a piece that's in the air doesn't drag.
+
+34
+00:01:55,720 --> 00:01:59,556
+And a piece that's pressed down, with more weight on it, doesn't
+
+35
+00:01:59,576 --> 00:02:01,784
+slip. Lift, put down, lift, put down.
+
+36
+00:02:01,804 --> 00:02:04,013
+It is learning to walk. Without legs.
+
+37
+00:02:05,933 --> 00:02:09,561
+Generation one hundred. Noodle has stopped going forward.
+
+38
+00:02:09,581 --> 00:02:10,649
+It goes sideways.
+
+39
+00:02:10,989 --> 00:02:13,248
+Ten and a half meters in ten seconds.
+
+40
+00:02:13,268 --> 00:02:15,773
+Almost nine times as far as at the start.
+
+41
+00:02:15,793 --> 00:02:19,776
+And look at the tracks. Real desert snakes leave the same kind of
+
+42
+00:02:19,796 --> 00:02:21,747
+tracks. It's called sidewinding.
+
+43
+00:02:25,167 --> 00:02:28,874
+I thought that was luck. So I ran the desert twenty four times,
+
+44
+00:02:28,894 --> 00:02:32,720
+from the start. All twenty four times, they invented sidewinding.
+
+45
+00:02:33,060 --> 00:02:36,217
+But in thirteen of them, the snakes lead with one side.
+
+46
+00:02:36,237 --> 00:02:39,972
+And in eleven, with the other. There are left handed deserts, and
+
+47
+00:02:39,992 --> 00:02:42,513
+right handed deserts. I did not expect that.
+
+48
+00:02:45,633 --> 00:02:49,015
+Meanwhile, in the lagoon, Ramen has a different idea.
+
+49
+00:02:49,035 --> 00:02:52,866
+Generation thirty. A tiny fin, right at the tip of the tail.
+
+50
+00:02:53,206 --> 00:02:56,618
+Generation fifty. One hundred. One hundred and fifty.
+
+51
+00:02:56,638 --> 00:03:01,280
+The fin crawls up the whole body, until the snake is basically a ribbon.
+
+52
+00:03:03,000 --> 00:03:07,386
+Twelve point four meters. Almost four times as far as in the beginning.
+
+53
+00:03:07,406 --> 00:03:10,613
+Real sea snakes have a flat tail like a paddle, too.
+
+54
+00:03:10,633 --> 00:03:12,847
+Ramen just didn't know when to stop.
+
+55
+00:03:15,767 --> 00:03:19,237
+So how different are they now? I put Ramen back on the sand.
+
+56
+00:03:19,257 --> 00:03:23,192
+One point three meters. It flaps like a flag that fell off its pole.
+
+57
+00:03:23,532 --> 00:03:26,346
+And Noodle in the water makes it to two point eight.
+
+58
+00:03:26,366 --> 00:03:29,180
+That is worse than its own great great grandparents.
+
+59
+00:03:29,200 --> 00:03:31,196
+They didn't just learn something new.
+
+60
+00:03:31,216 --> 00:03:32,613
+They forgot something old.
+
+61
+00:03:34,333 --> 00:03:36,947
+And they don't look like twins anymore, either.
+
+62
+00:03:36,967 --> 00:03:40,589
+Noodle is two meters long now. Ramen has shrunk to less than one.
+
+63
+00:03:40,609 --> 00:03:44,511
+If you met them on the street, you would not guess that their families
+
+64
+00:03:44,531 --> 00:03:46,080
+started out as exact copies.
+
+65
+00:03:48,000 --> 00:03:51,531
+And now, the sea level drops. Generation three hundred.
+
+66
+00:03:51,551 --> 00:03:53,984
+The water between the islands is gone.
+
+67
+00:03:54,004 --> 00:03:57,793
+One side sand, one side lagoon, and in the middle, a beach.
+
+68
+00:03:58,733 --> 00:04:01,080
+Noodle, meet Ramen. You two are family.
+
+69
+00:04:05,200 --> 00:04:09,425
+They have children, of course. Every child gets half of its numbers
+
+70
+00:04:09,445 --> 00:04:12,593
+from each side. This one got the long desert body.
+
+71
+00:04:12,613 --> 00:04:16,395
+But not the belly lift. And a fin, but only at the very tip.
+
+72
+00:04:16,735 --> 00:04:19,201
+On the sand, it doesn't even make one meter.
+
+73
+00:04:19,221 --> 00:04:21,913
+In the water, less than half of what Ramen does.
+
+74
+00:04:23,833 --> 00:04:26,069
+I tested ten thousand of these children.
+
+75
+00:04:26,089 --> 00:04:29,905
+Two out of three can't make even half the distance of their parents,
+
+76
+00:04:29,925 --> 00:04:32,048
+not on the sand, and not in the water.
+
+77
+00:04:32,388 --> 00:04:34,241
+There is nothing wrong with Noodle.
+
+78
+00:04:34,261 --> 00:04:36,060
+There is nothing wrong with Ramen.
+
+79
+00:04:36,080 --> 00:04:38,413
+Their parts just don't fit together anymore.
+
+80
+00:04:39,933 --> 00:04:42,340
+But then there is Udon. Udon got lucky.
+
+81
+00:04:42,360 --> 00:04:45,079
+The lift from Noodle, a full fin from Ramen.
+
+82
+00:04:45,099 --> 00:04:49,062
+So let's have a race. Four meters of sand, four meters of water,
+
+83
+00:04:49,082 --> 00:04:51,613
+four meters of grass. Pick your favorite.
+
+84
+00:04:52,533 --> 00:04:55,921
+Noodle flies over the sand. Udon is right behind.
+
+85
+00:04:55,941 --> 00:05:01,345
+Ramen is, well, trying. And in the last lane is Grandma, from generation zero.
+
+86
+00:05:01,685 --> 00:05:04,213
+In the water, Noodle suddenly has a problem.
+
+87
+00:05:04,233 --> 00:05:05,718
+And Udon just keeps going.
+
+88
+00:05:06,658 --> 00:05:09,243
+Udon wins. Sixteen point nine seconds.
+
+89
+00:05:09,263 --> 00:05:14,247
+Noodle needs twenty three. Ramen beats Grandma, by less than two seconds.
+
+90
+00:05:20,167 --> 00:05:22,950
+So Udon should take over the island, right?
+
+91
+00:05:22,970 --> 00:05:25,753
+No. There are no triathlons on this island.
+
+92
+00:05:25,773 --> 00:05:28,426
+The food is on the sand, or in the water.
+
+93
+00:05:28,446 --> 00:05:32,729
+On the sand, Noodle is faster. In the water, Ramen is much faster.
+
+94
+00:05:32,749 --> 00:05:34,880
+Udon is second place. Everywhere.
+
+95
+00:05:35,800 --> 00:05:38,085
+So when did they stop being one family?
+
+96
+00:05:38,105 --> 00:05:40,391
+I went back, and let them meet earlier.
+
+97
+00:05:40,411 --> 00:05:41,455
+Twenty times each.
+
+98
+00:05:41,795 --> 00:05:44,606
+After ten generations apart, they simply mix.
+
+99
+00:05:44,626 --> 00:05:47,186
+And then all of them move into the water.
+
+100
+00:05:47,206 --> 00:05:50,521
+Twenty out of twenty times, the desert ends up empty.
+
+101
+00:05:50,861 --> 00:05:53,946
+After thirty generations, it's almost a coin flip.
+
+102
+00:05:53,966 --> 00:05:57,609
+And after one hundred generations, it is always two groups.
+
+103
+00:05:57,629 --> 00:05:58,913
+There is no way back.
+
+104
+00:06:01,833 --> 00:06:04,017
+But maybe that is just what time does?
+
+105
+00:06:04,037 --> 00:06:07,843
+To check, I took the families from my twenty four deserts, and let
+
+106
+00:06:07,863 --> 00:06:09,873
+them have children with each other.
+
+107
+00:06:09,893 --> 00:06:13,525
+They never met before. They had just as many generations apart.
+
+108
+00:06:13,865 --> 00:06:16,931
+And their children run almost as well as their parents.
+
+109
+00:06:16,951 --> 00:06:18,670
+Ten and a half meters, or more.
+
+110
+00:06:18,690 --> 00:06:21,027
+So it isn't the time that breaks a family.
+
+111
+00:06:21,047 --> 00:06:23,047
+It's living in two different worlds.
+
+112
+00:06:24,767 --> 00:06:27,454
+But here is the problem. They don't know that.
+
+113
+00:06:27,474 --> 00:06:31,280
+A Noodle meets a Ramen, thinks, nice snake, and they have another
+
+114
+00:06:31,300 --> 00:06:33,046
+child that can't walk or swim.
+
+115
+00:06:33,386 --> 00:06:36,331
+I let that run for three hundred more generations.
+
+116
+00:06:36,351 --> 00:06:40,780
+More than one in four snakes is still something in between. It never stops.
+
+117
+00:06:42,500 --> 00:06:44,988
+So I added one more number. Pickiness.
+
+118
+00:06:45,008 --> 00:06:48,816
+How much a snake cares if the other one moves like itself.
+
+119
+00:06:48,836 --> 00:06:50,928
+It starts at zero. Nobody cares.
+
+120
+00:06:51,268 --> 00:06:53,678
+Thirty generations. Nothing. One hundred.
+
+121
+00:06:53,698 --> 00:06:56,227
+A few of them look twice. And then it tips.
+
+122
+00:06:56,567 --> 00:07:00,282
+Two hundred. Three hundred. Out of eight hundred snakes, four are
+
+123
+00:07:00,302 --> 00:07:01,547
+left in between. Four.
+
+124
+00:07:03,667 --> 00:07:07,486
+Nobody told them to do that. Picky snakes just had better children.
+
+125
+00:07:07,506 --> 00:07:10,981
+And that means the split didn't happen while they were apart.
+
+126
+00:07:11,001 --> 00:07:12,872
+The sea only made them different.
+
+127
+00:07:12,892 --> 00:07:15,508
+They became two families after they met again.
+
+128
+00:07:15,848 --> 00:07:18,247
+Subscribe to see who gets separated next.
+
+129
+00:07:20,167 --> 00:07:22,292
+Biologists have a name for this.
+
+130
+00:07:22,312 --> 00:07:26,582
+Reinforcement. They have found signs of it in real animals, like
+
+131
+00:07:26,602 --> 00:07:30,805
+flies and birds. Real animals have thousands of genes, and mine
+
+132
+00:07:30,825 --> 00:07:33,152
+have ten numbers. So this is a toy.
+
+133
+00:07:33,172 --> 00:07:38,313
+But it's a toy that split a family in two, and I only gave it sand and water.
+
+134
+00:07:39,233 --> 00:07:42,015
+Noodle and Ramen still live on the same island.
+
+135
+00:07:42,035 --> 00:07:44,638
+They pass each other on the beach every day.
+
+136
+00:07:44,658 --> 00:07:48,572
+One walks sideways, the other one is a ribbon, and neither of them
+
+137
+00:07:48,592 --> 00:07:50,241
+knows that they are related.
+
+138
+00:07:50,581 --> 00:07:56,230
+And yes. In the end, Ramen is the one that ended up in the soup.
