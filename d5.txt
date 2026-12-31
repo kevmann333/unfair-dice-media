@@ -10,24 +10,25 @@ Chapters
 2:24 24 deserts, two hands
 2:45 The fin
 3:15 Swapped
-3:47 They meet again
-4:39 Udon and the race
-5:35 When did they stop being family?
-6:01 The control test
-6:42 One more number: pickiness
+3:49 They meet again
+4:41 Udon and the race
+5:34 When did they stop being family?
+6:00 The control test
+6:41 One more number: pickiness
 7:03 The answer
-7:38 In the end
+7:37 In the end
 
 How the simulation works
 A snake is a wave running along 24 body pieces. Each piece has friction (or water resistance), and the forces decide where the snake goes; there is no inertia. Ten numbers are inherited: bend, bend slope, speed of the wave, number of waves, belly lift, timing of the lift, body length, fin height, fin length and a left/right bias. Muscle power is limited, and thin or thick bodies pay for it. Score: distance after 10 seconds. 400 snakes per island, parents are picked by small contests, every child mixes two parents and gets small random changes.
 Noodle and Ramen stand for a typical good snake (top quarter) of each family; the two families start as exact copies.
 Averages after 300 generations: sand family 10.95 m on sand, water family 12.4 m in water (1.2 m and 3.2 m at the start). 10,000 children: 2.5 m on sand and 4.6 m in water on average; 6,752 of them reach less than half of the matching parent family in both places, about 1 in 7 gets close to one of the parents.
 The desert was run 24 times: 13 lead with one side, 11 with the other. Children between different deserts reach 10.5 to 11 m.
-Reunions: 20 runs each. Snakes feed where they are faster, and each side feeds 400. "In between" means neither the full sand type nor the full water type. With pickiness, 0.6 to 3.3 percent are left in between when the families had been apart for at least 100 generations. The chart shows one of these runs.
+Reunions: 20 runs each. Snakes feed where they are faster, and each side feeds 400. "In between" means neither the full sand type nor the full water type. With pickiness, 0.5 to 3.3 percent are left in between when the families had been apart for at least 100 generations. The chart shows one of these runs.
 The numbers behind friction, water and muscles are simplified and chosen by me. This is a toy model, not a measurement of real snakes.
 
 Sources (checked December 2026)
 Sidewinding on sand: Marvi et al., Science 2014, https://arxiv.org/abs/1410.2945
+Sidewinding, tracks and body lift: https://en.wikipedia.org/wiki/Sidewinding
 Reinforcement: https://en.wikipedia.org/wiki/Reinforcement_(speciation)
 
 Simulation, animation, script, music and sound effects are my own. The narration is a synthetic voice.
