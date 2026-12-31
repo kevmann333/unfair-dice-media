@@ -5,21 +5,20 @@ This is a real physics simulation: points, muscles, gravity, friction and a fox.
 Chapters
 0:00 92 km/h without a brain
 0:27 How to build a blob
-0:45 Generation 0
-1:19 The rule
-1:35 They learn to walk
-1:56 1,000 families become one
-2:16 Faster than Usain Bolt
+0:46 Generation 0
+1:20 The rule
+1:36 They learn to walk
+1:57 1,000 families become one
+2:17 Faster than Usain Bolt
 2:52 Why don't they just grow?
-3:22 Four worlds, four bodies
-3:49 The race
-4:17 The logs
-5:13 Ice
-5:42 The Moon
-6:12 Jupiter
-6:40 My theory was wrong
-7:12 Wrong planet
-7:47 Where next?
+3:23 Meet Tent, Bouncy, Spider and Pony
+3:54 The race
+4:23 The logs
+5:18 Ice
+5:47 The Moon
+6:18 Jupiter
+6:45 My theory was wrong
+7:21 Wrong planet
 
 How the simulation works
 A creature is 3 to 12 points connected by springs. Some springs are muscles: they shorten and stretch in a fixed rhythm (up to 3.2 times per second). Points feel gravity and friction and can't push each other apart. Each generation has 1,000 creatures. Everyone gets 12 seconds; a fox starts 6 meters behind at 0.5 m/s and catches whoever it reaches. The best 20 are copied unchanged, the rest are children of the better ones with 1 to 3 small random changes. If more than half escape, the fox becomes 4% faster. Bodies can't be bigger than 2.4 meters, except in the experiment without that limit.
@@ -31,7 +30,7 @@ Sources (checked December 2026)
 Creatures that grew tall and fell over: Lehman et al., The Surprising Creativity of Digital Evolution, https://arxiv.org/abs/1803.03453
 Usain Bolt: 100 m in 9.58 s (Berlin 2009), 37.6 km/h on average
 
-Simulation, animation, script and music are my own. The narration is a synthetic voice.
+Simulation, animation, script, music and sound effects are my own. The narration is a synthetic voice.
 
 Watch next: I Taught Rabbits to Warn Each Other. Then One Learned to Lie. https://youtu.be/B1B12pjm-fI
 
