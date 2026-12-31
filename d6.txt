@@ -1,0 +1,56 @@
+A monkey that only makes random legal moves plays 12 classic games against a strong computer, more than 50 million rounds. In two games he is exactly as good as the computer. In two others he never won once. Then he got one sentence of advice per game.
+
+Every number comes from my own simulations.
+
+Chapters
+0:00 Meet Mango and Otto
+0:33 Luck or skill?
+0:54 Snakes and Ladders
+1:11 Rock Paper Scissors
+1:32 Uno
+1:48 Monopoly
+2:12 Pig
+2:29 Ludo
+2:43 Mancala
+2:55 Connect Four
+3:03 Battleship
+3:24 Yahtzee
+3:47 Chess
+4:21 Tic Tac Toe
+4:43 The whole list
+4:59 One sentence per game
+5:13 Pig, solved
+5:41 Uno and Monopoly
+6:48 The plan that backfires
+7:07 Two numbers per game
+
+How it was tested
+Mango picks uniformly at random among the legal choices. Players alternate who goes first. "Win" means a win for Mango; draws are counted separately.
+Win rate without / with one sentence (games played without a sentence):
+Snakes and Ladders 50.0 % (12 million)
+Rock Paper Scissors, first to 3: 50.0 % / 24.7 % (12 million)
+Uno, 2 players, one round: 38.2 % / 48.9 % (6 million)
+Monopoly, 2 players, no trades or auctions, stopped after 2,000 turns: 18.7 % / 39.0 %, unfinished 7.2 % / 14.3 % (1.2 million)
+Pig: 9.6 % / 50.0 % (12 million)
+Ludo, 2 players: 9.4 % / 18.3 % (3 million)
+Mancala (Kalah, 4 stones): 0.46 % (180,000)
+Connect Four: 0.21 % / 2.95 % (120,000)
+Battleship: 0.0025 % / 8.7 % (120,000)
+Yahtzee, higher score wins: 0.0003 % / 5.6 % (600,000)
+Chess: 0 wins, 7 draws in 10,000 games / 0 wins, 3 draws in 2,000 games
+Tic Tac Toe: 0 wins, 6.3 % draws / 0 wins, 45.8 % draws (6 million)
+
+Otto is strong, not perfect. Tic Tac Toe is played perfectly. Chess is Stockfish with 2,000 positions per move. Connect Four and Mancala look a few moves ahead. In Pig he stops at 20, in Battleship he shoots where a ship is most likely, in Yahtzee he aims for a high expected score, in Ludo, Uno and Monopoly he follows good rules of thumb. In Rock Paper Scissors he counts what usually followed the last two throws. A stronger Otto would push some numbers down a little.
+
+The game names belong to their owners. This video is not connected to or endorsed by any of them. All boards and figures are my own designs.
+
+Sources (checked December 2026)
+Pig and the "hold at 20" rule: https://en.wikipedia.org/wiki/Pig_(dice_game)
+Fool's mate: https://en.wikipedia.org/wiki/Fool%27s_mate
+Stockfish: https://stockfishchess.org
+
+Simulation, animation, script, music and sound effects are my own. The narration is a synthetic voice.
+
+Watch next: 9 Classic Games Ranked by How Unfair They Are https://youtu.be/M61J59pGNWI
+
+#boardgames #simulation

@@ -1,0 +1,5 @@
+A monkey that only makes random moves against a robot that plays to win. Results from my own simulations: Uno 38 %, Monopoly 19 %, Connect Four 1 in 480, chess 0 of 10,000, Rock Paper Scissors 50 %.
+
+Monopoly: two players, no trades. The game names belong to their owners; not affiliated. Synthetic voice.
+
+#shorts #boardgames #simulation
