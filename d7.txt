@@ -1,0 +1,36 @@
+What is the best first move in Connect Four, Tic Tac Toe, chess, Battleship or Minesweeper? I tested the opening move in eight classic games with simulations and a chess engine, and ranked them by how much that first move matters. In one game it makes no difference at all. In another, a single move decides everything.
+
+Watch next: 9 classic games ranked by how unfair they are
+https://youtu.be/M61J59pGNWI
+
+Chapters
+0:00 He already lost
+0:29 Othello
+0:42 Chess
+1:11 Tic Tac Toe
+1:50 Hangman
+2:16 Battleship
+2:48 Minesweeper
+3:29 Mancala
+4:24 Connect Four
+4:50 Does one good move help a monkey?
+5:18 The whole list
+
+How I tested it (first player wins / loses / draws)
+Othello: first move, then three possible replies. Both players take corners if possible, otherwise flip the most discs. 1 million games per reply. Second player wins 54.3% (diagonal), 48.1% (parallel), 46.7% (perpendicular).
+Chess: Stockfish 16, depth 22, one run per move, value in pawns for White. e4 +0.35, d4 +0.34, Nf3 +0.26, g3 +0.24, c4 +0.21 ... g4 -1.06.
+Tic Tac Toe: win if possible, block if necessary, otherwise random. 4 million games per opening. Corner 35.7 / 12.2 / 52.2, center 30.0 / 4.2 / 65.9, edge 26.9 / 25.9 / 47.2.
+Hangman: the 20,000 most common English words with 4 to 12 letters (wordfreq list). Share of words that contain the letter.
+Battleship: 10x10 grid, ships of 5, 4, 3, 3 and 2, placed at random. 20 million fleets. Real people do not place ships at random.
+Minesweeper: 9x9 with 10 mines, first click is never a mine. 400,000 boards per square. Expert is 30x16 with 99 mines. "Opens the board" means the clicked square has no mine next to it.
+Mancala (Kalah): 6 holes, 4 stones. Casual players take an extra turn first, then the biggest capture, otherwise random. 3 million games per hole. Hole 3: 55.4 / 39.6 / 5.0. Hole 6: 75.2 / 20.3 / 4.5. Hole 1: 21.9 / 73.9 / 4.3. The second test is a search 14 moves deep.
+Connect Four: known results for perfect play. The last test is random play after a fixed first piece against a computer that looks 4 moves ahead, 1 million games per column. Wins: outer column 1.4%, middle 2.35%.
+Other strategies will give other numbers.
+
+Sources
+Connect Four: solved in 1988 by James D. Allen and, independently, Victor Allis. Results per column: Wikipedia, Connect Four.
+Chess engine: Stockfish 16. Word list: wordfreq.
+
+The narration is a synthetic voice. Simulations, script, animation, music and sound were made for this video. Game names belong to their respective owners. This channel is not affiliated with any publisher.
+
+#boardgames #strategy #simulation

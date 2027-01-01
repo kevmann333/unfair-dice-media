@@ -1,0 +1,415 @@
+1
+00:00:00,150 --> 00:00:03,590
+This is Mango. He just dropped his first piece in Connect Four.
+
+2
+00:00:03,610 --> 00:00:04,908
+And he has already lost.
+
+3
+00:00:05,148 --> 00:00:08,806
+If the other player makes no mistakes, this one move loses the game.
+
+4
+00:00:08,826 --> 00:00:10,753
+And you have probably played it too.
+
+5
+00:00:11,413 --> 00:00:15,319
+So what should he have done? I tested the first move in eight classic
+
+6
+00:00:15,339 --> 00:00:19,414
+games. Some with millions of simulated rounds, some with a chess engine.
+
+7
+00:00:19,654 --> 00:00:22,709
+In one of them, your first move doesn't matter at all.
+
+8
+00:00:22,729 --> 00:00:26,239
+In another, the move everybody recommends is not the best one.
+
+9
+00:00:26,259 --> 00:00:28,687
+And in the last one, it decides everything.
+
+10
+00:00:29,647 --> 00:00:32,921
+Number eight. Othello. You have four possible first moves.
+
+11
+00:00:32,941 --> 00:00:34,512
+Take a second, and pick one.
+
+12
+00:00:35,952 --> 00:00:39,578
+It doesn't matter. Turn the board, and all four are the same move.
+
+13
+00:00:39,598 --> 00:00:41,953
+You cannot get this wrong. Good job, Mango.
+
+14
+00:00:42,613 --> 00:00:45,538
+Number seven. Chess. Twenty possible first moves.
+
+15
+00:00:45,558 --> 00:00:50,465
+I gave all of them to Stockfish, one of the strongest chess programs in the world.
+
+16
+00:00:50,705 --> 00:00:53,764
+The winner is almost a tie. King's pawn, two squares.
+
+17
+00:00:53,784 --> 00:00:57,713
+Or queen's pawn, two squares. Each is worth about a third of a pawn.
+
+18
+00:00:57,733 --> 00:00:59,688
+Everything else is a little worse.
+
+19
+00:00:59,928 --> 00:01:03,460
+And then there is this one. The pawn in front of your knight, two
+
+20
+00:01:03,480 --> 00:01:06,957
+squares forward. You had the first move in the game, and now you
+
+21
+00:01:06,977 --> 00:01:09,087
+are the one who is a whole pawn behind.
+
+22
+00:01:09,107 --> 00:01:10,453
+Of course Mango loves it.
+
+23
+00:01:11,713 --> 00:01:14,867
+Number six. Tic Tac Toe. Corner, edge, or center?
+
+24
+00:01:14,887 --> 00:01:17,133
+Most people I know take the center.
+
+25
+00:01:18,373 --> 00:01:21,388
+So I let two casual players play twelve million games.
+
+26
+00:01:21,408 --> 00:01:24,928
+They win if they can, they block if they have to, and otherwise
+
+27
+00:01:24,948 --> 00:01:26,332
+they just pick something.
+
+28
+00:01:26,572 --> 00:01:29,718
+The center almost never loses. Only four percent.
+
+29
+00:01:29,738 --> 00:01:33,400
+But it also only wins thirty. The corner wins thirty six.
+
+30
+00:01:33,640 --> 00:01:37,079
+Here is why. If you start in the corner, there are eight squares
+
+31
+00:01:37,099 --> 00:01:38,970
+left, and only one of them is safe.
+
+32
+00:01:38,990 --> 00:01:42,644
+The center. Every other answer loses, if you know what you're doing.
+
+33
+00:01:43,484 --> 00:01:46,640
+And the edge? It wins twenty seven and loses twenty six.
+
+34
+00:01:46,660 --> 00:01:49,987
+You had the first move, and you turned it into a coin flip.
+
+35
+00:01:51,147 --> 00:01:53,952
+Number five. Hangman. You get one letter. Which one?
+
+36
+00:01:55,392 --> 00:01:58,265
+I checked twenty thousand common English words.
+
+37
+00:01:58,285 --> 00:02:01,036
+The letter E is in sixty two percent of them.
+
+38
+00:02:01,056 --> 00:02:02,391
+So, just say E. Right?
+
+39
+00:02:02,631 --> 00:02:06,215
+Well, count the lines first. If the word has only four letters,
+
+40
+00:02:06,235 --> 00:02:09,534
+A is better than E. And if it has eleven or twelve, say I.
+
+41
+00:02:09,554 --> 00:02:11,651
+It's in about eighty percent of them.
+
+42
+00:02:11,891 --> 00:02:14,953
+Mango's first guess was Q. That's one word in ninety.
+
+43
+00:02:16,313 --> 00:02:19,820
+Number four. Battleship. Somewhere out there, the enemy is hiding.
+
+44
+00:02:21,680 --> 00:02:23,815
+A hundred squares. Where do you shoot first?
+
+45
+00:02:24,955 --> 00:02:28,402
+I placed twenty million random fleets, and counted how often each
+
+46
+00:02:28,422 --> 00:02:29,735
+square was hiding a ship.
+
+47
+00:02:29,975 --> 00:02:31,814
+In the corner, it's seven percent.
+
+48
+00:02:31,834 --> 00:02:33,510
+In the middle, it's twenty two.
+
+49
+00:02:33,530 --> 00:02:35,971
+One single shot, and it's three times better.
+
+50
+00:02:36,211 --> 00:02:39,523
+Because a ship can cross the middle in lots of different ways.
+
+51
+00:02:39,543 --> 00:02:41,887
+But only very few of them fit into a corner.
+
+52
+00:02:41,907 --> 00:02:45,326
+So shoot in the middle. And if you're the one who is hiding, now
+
+53
+00:02:45,346 --> 00:02:47,153
+you know where nobody should look.
+
+54
+00:02:48,413 --> 00:02:51,991
+Number three. Minesweeper. This one is different, because in most
+
+55
+00:02:52,011 --> 00:02:54,261
+versions your first click is always safe.
+
+56
+00:02:54,281 --> 00:02:55,810
+So it doesn't matter, right?
+
+57
+00:02:56,550 --> 00:02:58,572
+But a safe click can still be useless.
+
+58
+00:02:58,592 --> 00:03:01,902
+You click, you get a single number, and now you have to guess.
+
+59
+00:03:01,922 --> 00:03:05,447
+What you want is an empty square, because that opens up the board.
+
+60
+00:03:05,687 --> 00:03:09,106
+Click in the middle, and that happens thirty two percent of the
+
+61
+00:03:09,126 --> 00:03:12,216
+time. On the edge, fifty. And in the corner, sixty seven.
+
+62
+00:03:12,456 --> 00:03:16,040
+A square in the middle has eight neighbors that could all be mines.
+
+63
+00:03:16,060 --> 00:03:19,535
+A corner has three. On the big expert board, it's fifteen percent
+
+64
+00:03:19,555 --> 00:03:23,999
+against fifty. So the worst square in Battleship is the best square in Minesweeper.
+
+65
+00:03:24,339 --> 00:03:26,499
+Next time, I test the best second move.
+
+66
+00:03:26,519 --> 00:03:28,287
+Subscribe if you want to see it.
+
+67
+00:03:29,447 --> 00:03:32,645
+Number two. Mancala. And this is the one I didn't expect.
+
+68
+00:03:32,665 --> 00:03:36,936
+You have six holes with four stones each, and you pick one of them to start.
+
+69
+00:03:37,176 --> 00:03:39,122
+The famous move is the third hole.
+
+70
+00:03:39,142 --> 00:03:42,650
+Your last stone lands in your store, and you get a free turn.
+
+71
+00:03:42,670 --> 00:03:44,732
+That's the move everybody tells you.
+
+72
+00:03:44,752 --> 00:03:47,162
+And it's good. It wins fifty five percent.
+
+73
+00:03:47,702 --> 00:03:49,753
+But there is a hole that wins seventy five.
+
+74
+00:03:51,713 --> 00:03:54,407
+It's this one. The sixth. You don't get a free turn.
+
+75
+00:03:54,427 --> 00:03:57,538
+It looks terrible. But watch what happens on the other side.
+
+76
+00:03:57,778 --> 00:04:01,658
+Three of your stones land in the first three holes of your opponent.
+
+77
+00:04:01,678 --> 00:04:04,928
+And now their third hole has five stones instead of four.
+
+78
+00:04:04,948 --> 00:04:07,853
+Their free turn is gone. You didn't take the bonus.
+
+79
+00:04:07,873 --> 00:04:09,057
+You took away theirs.
+
+80
+00:04:09,797 --> 00:04:12,487
+But be careful. That was against casual players.
+
+81
+00:04:12,507 --> 00:04:16,043
+When I let a computer look fourteen moves ahead, the third hole
+
+82
+00:04:16,063 --> 00:04:17,285
+came out on top again.
+
+83
+00:04:17,525 --> 00:04:20,837
+So the best first move depends on who is sitting in front of you.
+
+84
+00:04:20,857 --> 00:04:23,553
+And the first hole? That one loses three out of four.
+
+85
+00:04:24,813 --> 00:04:29,165
+Number one. Connect Four. Here, one single move decides the whole game.
+
+86
+00:04:29,405 --> 00:04:31,172
+This game is completely solved.
+
+87
+00:04:31,192 --> 00:04:34,801
+Since nineteen eighty eight, we know what happens if both sides
+
+88
+00:04:34,821 --> 00:04:37,625
+play perfectly. Start in the middle, and you win.
+
+89
+00:04:37,645 --> 00:04:40,563
+Always. Start one step next to it, and it's a draw.
+
+90
+00:04:40,803 --> 00:04:43,836
+And start in any of the four outer columns, and you lose.
+
+91
+00:04:43,856 --> 00:04:47,585
+You had seven choices. Four of them hand the game to the other player,
+
+92
+00:04:47,605 --> 00:04:49,620
+before they have even touched a piece.
+
+93
+00:04:50,880 --> 00:04:53,838
+But nobody plays perfectly. Especially not Mango.
+
+94
+00:04:53,858 --> 00:04:58,092
+So does one good move help somebody who has no idea what happens next?
+
+95
+00:04:58,332 --> 00:05:01,829
+I let him play four million games against Otto, the computer.
+
+96
+00:05:01,849 --> 00:05:05,288
+His first piece was fixed. Everything after that was random.
+
+97
+00:05:05,528 --> 00:05:09,351
+Starting in the outer column, he wins fourteen out of a thousand.
+
+98
+00:05:09,371 --> 00:05:11,480
+Starting in the middle, twenty four.
+
+99
+00:05:11,500 --> 00:05:13,431
+He still loses almost everything.
+
+100
+00:05:13,451 --> 00:05:16,920
+But one good move gave a monkey about two thirds more wins.
+
+101
+00:05:18,380 --> 00:05:22,220
+So here is the whole list. Take a screenshot before your next game night.
+
+102
+00:05:26,480 --> 00:05:29,465
+And if you think the first move is unfair, you're right.
+
+103
+00:05:29,485 --> 00:05:31,772
+I ranked nine games by how unfair they are.
+
+104
+00:05:31,792 --> 00:05:32,630
+It's right here.
