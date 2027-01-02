@@ -1,0 +1,439 @@
+1
+00:00:00,150 --> 00:00:03,014
+Das ist Mango. Mango hat gerade seinen ersten Stein bei Vier
+
+2
+00:00:03,034 --> 00:00:03,975
+gewinnt eingeworfen.
+
+3
+00:00:04,035 --> 00:00:04,918
+Und schon verloren.
+
+4
+00:00:05,147 --> 00:00:08,390
+Macht der Gegner keinen Fehler, verliert dieser Zug das Spiel.
+
+5
+00:00:08,450 --> 00:00:10,903
+Und ich wette, du hast ihn auch schon gespielt.
+
+6
+00:00:11,413 --> 00:00:14,255
+Was wäre richtig gewesen? Ich habe den ersten Zug in acht
+
+7
+00:00:14,275 --> 00:00:15,711
+klassischen Spielen getestet.
+
+8
+00:00:15,771 --> 00:00:18,669
+Manche mit Millionen simulierter Partien, andere mit einem
+
+9
+00:00:18,689 --> 00:00:19,424
+Schachprogramm.
+
+10
+00:00:19,654 --> 00:00:21,882
+In einem ist der erste Zug egal.
+
+11
+00:00:21,942 --> 00:00:26,557
+In einem anderen ist der Zug, den alle empfehlen, nicht der beste.
+
+12
+00:00:26,617 --> 00:00:29,126
+Und im letzten entscheidet er alles.
+
+13
+00:00:29,646 --> 00:00:33,590
+Nummer acht. Othello. Du hast vier mögliche erste Züge.
+
+14
+00:00:33,650 --> 00:00:34,999
+Such dir einen aus.
+
+15
+00:00:35,951 --> 00:00:39,053
+Egal welchen. Dreh das Brett, und alle vier sind derselbe.
+
+16
+00:00:39,113 --> 00:00:41,030
+Hier kannst du nichts falsch machen.
+
+17
+00:00:41,090 --> 00:00:42,093
+Gut gemacht, Mango.
+
+18
+00:00:42,613 --> 00:00:45,482
+Nummer sieben. Schach. Zwanzig erste Züge.
+
+19
+00:00:45,542 --> 00:00:49,149
+Ich habe alle Stockfish gegeben, einem der stärksten
+
+20
+00:00:49,169 --> 00:00:50,475
+Programme der Welt.
+
+21
+00:00:50,705 --> 00:00:52,330
+Es ist fast ein Gleichstand.
+
+22
+00:00:52,390 --> 00:00:55,485
+Königsbauer zwei Felder. Oder Damenbauer zwei Felder.
+
+23
+00:00:55,545 --> 00:00:57,875
+Jeder ist etwa einen Drittelbauern wert.
+
+24
+00:00:57,935 --> 00:00:59,678
+Der Rest ist etwas schlechter.
+
+25
+00:00:59,928 --> 00:01:04,600
+Und dann gibt es den hier. Der Bauer vor dem Springer, zwei Felder.
+
+26
+00:01:04,660 --> 00:01:09,332
+Du hattest den ersten Zug, und jetzt liegst du einen Bauern zurück.
+
+27
+00:01:09,392 --> 00:01:11,193
+Mango liebt ihn natürlich.
+
+28
+00:01:11,713 --> 00:01:15,217
+Nummer sechs. Tic-Tac-Toe. Ecke, Rand oder Mitte?
+
+29
+00:01:15,277 --> 00:01:17,200
+Fast alle nehmen die Mitte.
+
+30
+00:01:18,373 --> 00:01:21,750
+Zwei Gelegenheitsspieler, zwölf Millionen Partien.
+
+31
+00:01:21,810 --> 00:01:26,342
+Sie gewinnen, wenn es geht, blocken, wenn sie müssen, sonst Zufall.
+
+32
+00:01:26,572 --> 00:01:28,307
+Die Mitte verliert fast nie.
+
+33
+00:01:28,366 --> 00:01:31,292
+Nur vier Prozent. Aber sie gewinnt nur dreißig.
+
+34
+00:01:31,352 --> 00:01:33,400
+Die Ecke gewinnt sechsunddreißig.
+
+35
+00:01:33,640 --> 00:01:37,614
+Warum? Startest du in der Ecke, bleiben acht Felder, und nur
+
+36
+00:01:37,634 --> 00:01:38,745
+eines ist sicher.
+
+37
+00:01:38,805 --> 00:01:43,254
+Die Mitte. Jede andere Antwort verliert, wenn du weißt, was du tust.
+
+38
+00:01:43,484 --> 00:01:46,529
+Und der Rand? Gewinnt 27 und verliert 26 Prozent.
+
+39
+00:01:46,589 --> 00:01:50,636
+Du hattest den ersten Zug und hast einen Münzwurf daraus gemacht.
+
+40
+00:01:51,146 --> 00:01:52,902
+Nummer fünf. Galgenmännchen.
+
+41
+00:01:52,962 --> 00:01:55,161
+Du sagst einen Buchstaben. Welchen?
+
+42
+00:01:55,391 --> 00:01:59,277
+Ich habe zwanzigtausend häufige englische Wörter geprüft.
+
+43
+00:01:59,337 --> 00:02:02,400
+Das E steckt in 62 Prozent. Also das E, oder?
+
+44
+00:02:02,630 --> 00:02:07,256
+Zähl zuerst die Striche. Bei vier Buchstaben schlägt das A das E.
+
+45
+00:02:07,316 --> 00:02:09,868
+Und bei elf oder zwölf ist es das I.
+
+46
+00:02:09,928 --> 00:02:11,623
+Es steckt in 80 Prozent.
+
+47
+00:02:11,890 --> 00:02:15,670
+Mango hat mit Q angefangen. Eines von neunzig Wörtern.
+
+48
+00:02:16,313 --> 00:02:18,240
+Nummer vier. Schiffe versenken.
+
+49
+00:02:18,300 --> 00:02:21,169
+Irgendwo da draußen versteckt sich der Gegner.
+
+50
+00:02:21,680 --> 00:02:24,526
+Hundert Felder. Wohin schießt du zuerst?
+
+51
+00:02:24,955 --> 00:02:28,241
+Ich habe zwanzig Millionen Flotten zufällig aufgestellt und
+
+52
+00:02:28,261 --> 00:02:29,754
+gezählt, wo ein Schiff lag.
+
+53
+00:02:29,974 --> 00:02:33,108
+In der Ecke sieben Prozent. In der Mitte 22.
+
+54
+00:02:33,168 --> 00:02:35,728
+Ein einziger Schuss, dreimal besser.
+
+55
+00:02:36,211 --> 00:02:39,736
+Denn durch die Mitte passt ein Schiff auf viele Arten.
+
+56
+00:02:39,796 --> 00:02:41,615
+In eine Ecke nur auf wenige.
+
+57
+00:02:41,675 --> 00:02:45,637
+Also schieß in die Mitte. Und wenn du dich versteckst, weißt
+
+58
+00:02:45,657 --> 00:02:47,893
+du jetzt, wo keiner suchen sollte.
+
+59
+00:02:48,413 --> 00:02:52,738
+Nummer drei. Minesweeper. Das hier ist anders, denn der erste
+
+60
+00:02:52,758 --> 00:02:54,732
+Klick ist fast immer sicher.
+
+61
+00:02:54,792 --> 00:02:55,899
+Also egal, oder?
+
+62
+00:02:56,550 --> 00:02:59,072
+Aber ein sicherer Klick kann nutzlos sein.
+
+63
+00:02:59,132 --> 00:03:02,199
+Es erscheint eine einzige Zahl, und du musst raten.
+
+64
+00:03:02,259 --> 00:03:05,447
+Du willst ein leeres Feld, denn das öffnet das Brett.
+
+65
+00:03:05,687 --> 00:03:09,104
+In der Mitte klappt das in 32 Prozent der Fälle.
+
+66
+00:03:09,164 --> 00:03:11,507
+Am Rand in 50. In der Ecke in 67.
+
+67
+00:03:12,456 --> 00:03:15,935
+In der Mitte gibt es acht Nachbarn, die Minen sein können.
+
+68
+00:03:15,995 --> 00:03:19,595
+In der Ecke drei. Auf dem Expertenbrett 15 gegen 50 Prozent.
+
+69
+00:03:19,655 --> 00:03:24,099
+Das schlechteste Feld bei Schiffe versenken ist das beste bei Minesweeper.
+
+70
+00:03:24,339 --> 00:03:26,607
+Nächstes Mal: der beste zweite Zug.
+
+71
+00:03:26,668 --> 00:03:28,936
+Abonnier, wenn du ihn sehen willst.
+
+72
+00:03:29,446 --> 00:03:32,737
+Nummer zwei. Mancala. Damit hatte ich nicht gerechnet.
+
+73
+00:03:32,797 --> 00:03:36,945
+Sechs Mulden mit je vier Steinen, und du wählst eine für den Anfang.
+
+74
+00:03:37,175 --> 00:03:39,542
+Der berühmte Zug ist die dritte Mulde.
+
+75
+00:03:39,602 --> 00:03:43,791
+Der letzte Stein landet in deinem Lager, und du bist noch mal dran.
+
+76
+00:03:43,851 --> 00:03:46,029
+Den empfehlen alle. Und er ist gut.
+
+77
+00:03:46,089 --> 00:03:47,451
+Er gewinnt 55 Prozent.
+
+78
+00:03:47,701 --> 00:03:49,681
+Aber eine Mulde gewinnt 75.
+
+79
+00:03:51,713 --> 00:03:54,158
+Diese hier. Die sechste. Kein Extrazug.
+
+80
+00:03:54,218 --> 00:03:57,548
+Sieht furchtbar aus. Aber schau auf die andere Seite.
+
+81
+00:03:57,778 --> 00:04:01,549
+Drei deiner Steine landen in den ersten drei Mulden des Gegners.
+
+82
+00:04:01,609 --> 00:04:04,373
+Seine dritte hat jetzt fünf Steine, nicht vier.
+
+83
+00:04:04,433 --> 00:04:07,908
+Sein Extrazug ist weg. Du hast das Geschenk nicht genommen.
+
+84
+00:04:07,968 --> 00:04:09,547
+Du hast ihm seins genommen.
+
+85
+00:04:09,797 --> 00:04:12,567
+Aber Vorsicht. Das galt gegen Gelegenheitsspieler.
+
+86
+00:04:12,627 --> 00:04:16,052
+Bei einem Computer, der vierzehn Züge voraussieht, lag wieder
+
+87
+00:04:16,072 --> 00:04:17,295
+die dritte Mulde vorn.
+
+88
+00:04:17,525 --> 00:04:20,624
+Es kommt also darauf an, wer dir gegenübersitzt.
+
+89
+00:04:20,684 --> 00:04:24,303
+Und die erste Mulde? Die verliert drei von vier Spielen.
+
+90
+00:04:24,813 --> 00:04:29,126
+Nummer eins. Vier gewinnt. Ein einziger Zug entscheidet alles.
+
+91
+00:04:29,405 --> 00:04:32,934
+Dieses Spiel ist gelöst. Seit 1988 wissen wir, was bei
+
+92
+00:04:32,954 --> 00:04:34,577
+perfektem Spiel passiert.
+
+93
+00:04:34,637 --> 00:04:37,083
+Fang in der Mitte an, und du gewinnst.
+
+94
+00:04:37,143 --> 00:04:40,563
+Immer. Eine Spalte daneben, und es ist unentschieden.
+
+95
+00:04:40,803 --> 00:04:44,055
+Und in jeder der vier äußeren Spalten verlierst du.
+
+96
+00:04:44,115 --> 00:04:46,149
+Du hattest sieben Möglichkeiten.
+
+97
+00:04:46,209 --> 00:04:50,360
+Vier schenken dem Gegner das Spiel, bevor er einen Stein berührt.
+
+98
+00:04:50,879 --> 00:04:52,628
+Aber niemand spielt perfekt.
+
+99
+00:04:52,688 --> 00:04:56,248
+Mango schon gar nicht. Hilft ein guter Zug jemandem, der
+
+100
+00:04:56,268 --> 00:04:58,102
+nicht weiß, was danach kommt?
+
+101
+00:04:58,332 --> 00:05:02,227
+Mango spielte vier Millionen Partien gegen Otto, den Computer.
+
+102
+00:05:02,287 --> 00:05:05,298
+Der erste Stein vorgegeben. Alles andere Zufall.
+
+103
+00:05:05,528 --> 00:05:08,950
+Von der äußeren Spalte gewinnt er 14 von tausend.
+
+104
+00:05:09,010 --> 00:05:12,644
+Von der Mitte 24. Er verliert immer noch fast alles.
+
+105
+00:05:12,704 --> 00:05:17,321
+Aber ein guter Zug brachte dem Affen etwa zwei Drittel mehr Siege.
+
+106
+00:05:18,379 --> 00:05:22,422
+Hier ist die ganze Liste. Mach einen Screenshot vor deinem
+
+107
+00:05:22,442 --> 00:05:23,893
+nächsten Spieleabend.
+
+108
+00:05:26,480 --> 00:05:29,098
+Findest du Anfangen unfair? Du hast recht.
+
+109
+00:05:29,158 --> 00:05:32,028
+Ich habe neun Spiele nach Unfairness sortiert.
+
+110
+00:05:32,088 --> 00:05:32,760
+Genau hier.

@@ -1,0 +1,28 @@
+Le meilleur premier coup dans 8 jeux classiques
+Quel est le meilleur premier coup à Puissance 4, au Morpion, aux échecs, à la Bataille navale ou au Démineur ? J'ai testé le premier coup de huit jeux classiques avec des simulations et un moteur d'échecs, et je les ai classés selon son importance. Dans l'un, il ne change rien. Dans un autre, un seul coup décide de tout.
+
+À voir ensuite : 9 jeux classiques, du plus juste au plus injuste
+https://youtu.be/M61J59pGNWI
+
+Chapitres
+0:00 Il a déjà perdu
+0:29 Othello
+0:42 Échecs
+1:11 Morpion
+1:50 Le Pendu
+2:16 Bataille navale
+2:48 Démineur
+3:29 Mancala
+4:24 Puissance 4
+4:50 Un bon coup aide-t-il un singe ?
+5:18 La liste complète
+
+Comment j'ai testé
+Morpion : 4 millions de parties par ouverture. Pendu : les 20 000 mots anglais les plus courants de 4 à 12 lettres, les chiffres sont donc différents en français. Bataille navale : 20 millions de flottes au hasard. Démineur : grille 9x9 avec 10 mines ; le premier clic n'est jamais une mine. Mancala (Kalah) : 6 trous, 4 pierres, 3 millions de parties par trou. Échecs : Stockfish 16, profondeur 22. Puissance 4 : résultats connus en jeu parfait. Les détails sont dans la description en anglais. D'autres stratégies donneront d'autres chiffres.
+
+Sources
+Puissance 4 : résolu en 1988 par James D. Allen et, séparément, par Victor Allis. Résultats par colonne : Wikipedia, Connect Four. Mots : wordfreq.
+
+La voix est synthétique. Les simulations, le texte, l'animation, la musique et le son ont été faits pour cette vidéo. Les noms des jeux appartiennent à leurs propriétaires. Cette chaîne n'est affiliée à aucun éditeur.
+
+#jeuxdesociete #strategie #simulation

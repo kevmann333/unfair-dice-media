@@ -1,0 +1,459 @@
+1
+00:00:00,300 --> 00:00:02,837
+Bei Schlangen und Leitern entscheidest du nichts.
+
+2
+00:00:02,897 --> 00:00:04,652
+Du würfelst, du ziehst, du hoffst.
+
+3
+00:00:04,712 --> 00:00:06,258
+Das muss doch fair sein, oder?
+
+4
+00:00:06,598 --> 00:00:09,419
+Ich habe es zehn Millionen Mal gespielt.
+
+5
+00:00:09,479 --> 00:00:11,873
+Wer zuerst würfelte, gewann öfter.
+
+6
+00:00:12,203 --> 00:00:15,618
+Nicht viel öfter. Aber dann habe ich mir acht andere Spiele
+
+7
+00:00:15,638 --> 00:00:17,481
+angesehen, und es wurde seltsam.
+
+8
+00:00:17,541 --> 00:00:20,458
+In einem davon verlierst du eher, wenn du anfängst.
+
+9
+00:00:20,788 --> 00:00:24,845
+Und in einem anderen wird es fairer, je besser du spielst.
+
+10
+00:00:24,905 --> 00:00:28,541
+Bis du perfekt spielst. Dann ist es komplett unfair.
+
+11
+00:00:30,074 --> 00:00:33,791
+So funktioniert es. Für jedes Spiel habe ich eine Simulation
+
+12
+00:00:33,811 --> 00:00:37,031
+geschrieben, in der beide dieselbe Strategie nutzen.
+
+13
+00:00:37,091 --> 00:00:39,047
+Gleiches Gehirn, gleiches Glück.
+
+14
+00:00:39,107 --> 00:00:41,618
+Der einzige Unterschied ist, wer anfängt.
+
+15
+00:00:41,958 --> 00:00:46,459
+Dann habe ich die Unentschieden entfernt und eine Frage gestellt.
+
+16
+00:00:46,519 --> 00:00:50,255
+Wie viele der entschiedenen Spiele gewann, wer anfing?
+
+17
+00:00:50,315 --> 00:00:54,234
+Fünfzig Prozent sind fair. Alles andere ist ein unfairer
+
+18
+00:00:54,254 --> 00:00:56,485
+Vorteil, verteilt vor dem Spiel.
+
+19
+00:00:57,713 --> 00:01:00,766
+Fangen wir sanft an. Schlangen und Leitern.
+
+20
+00:01:00,826 --> 00:01:04,236
+Zwei Spieler, ein Würfel, genauer Wurf ins Ziel.
+
+21
+00:01:04,296 --> 00:01:06,706
+Wer anfängt, gewinnt 50,8 Prozent.
+
+22
+00:01:08,089 --> 00:01:10,801
+Dieser kleine Vorteil ist reines Tempo.
+
+23
+00:01:10,861 --> 00:01:15,027
+Kämen beide in derselben Runde ans Ziel, ist der zuerst da,
+
+24
+00:01:15,047 --> 00:01:16,375
+der angefangen hat.
+
+25
+00:01:18,065 --> 00:01:22,545
+Ich wollte das reparieren. Der Zweite bekam zwei Felder Vorsprung.
+
+26
+00:01:22,605 --> 00:01:26,586
+Und es wurde schlimmer. Der Vorteil des Ersten verdoppelte
+
+27
+00:01:26,606 --> 00:01:28,517
+sich fast, auf 51,5 Prozent.
+
+28
+00:01:28,847 --> 00:01:31,682
+Schau aufs Brett, dann siehst du, warum.
+
+29
+00:01:31,742 --> 00:01:35,219
+Auf Feld eins und Feld vier steht je eine Leiter.
+
+30
+00:01:35,279 --> 00:01:38,971
+Startest du auf Feld zwei, triffst du die erste nie.
+
+31
+00:01:39,031 --> 00:01:41,081
+Der Vorsprung war eine Falle.
+
+32
+00:01:41,622 --> 00:01:45,791
+Als Nächstes Ludo. Zwei Spieler, je vier Figuren, und beide
+
+33
+00:01:45,811 --> 00:01:47,849
+schlagen, wann immer es geht.
+
+34
+00:01:47,909 --> 00:01:50,276
+Wer anfängt, gewinnt 50,9 Prozent.
+
+35
+00:01:50,336 --> 00:01:55,019
+Ein so langes Spiel gibt dir Zeit, einen verlorenen Zug aufzuholen.
+
+36
+00:01:55,079 --> 00:01:57,656
+Und Zeit, immer wieder rauszufliegen.
+
+37
+00:02:00,849 --> 00:02:04,789
+Schiffe versenken. Beide suchen im Schachbrettmuster und
+
+38
+00:02:04,809 --> 00:02:07,476
+schießen nach einem Treffer rundherum.
+
+39
+00:02:07,536 --> 00:02:09,336
+Wer anfängt: 51,6 Prozent.
+
+40
+00:02:10,799 --> 00:02:14,984
+Hier ist die Lösung gratis. In etwa drei Prozent der Spiele
+
+41
+00:02:15,004 --> 00:02:17,620
+brauchten beide gleich viele Schüsse.
+
+42
+00:02:17,680 --> 00:02:20,623
+Also gib dem Zweiten einen letzten Schuss.
+
+43
+00:02:20,683 --> 00:02:23,696
+Trifft er auch alles, ist es unentschieden.
+
+44
+00:02:23,756 --> 00:02:25,499
+Der Vorteil verschwindet.
+
+45
+00:02:27,279 --> 00:02:32,232
+Jetzt tut es langsam weh. Das ist Pig, ein Würfelspiel mit einer Regel.
+
+46
+00:02:32,292 --> 00:02:36,460
+Würfle und sammle Punkte, aber bei einer Eins ist alles aus
+
+47
+00:02:36,480 --> 00:02:37,524
+diesem Zug weg.
+
+48
+00:02:37,584 --> 00:02:39,806
+Wer zuerst hundert hat, gewinnt.
+
+49
+00:02:40,490 --> 00:02:44,706
+Hören beide bei zwanzig auf, gewinnt der Erste 53,5 Prozent.
+
+50
+00:02:44,766 --> 00:02:47,710
+Pig ist kurz, und jeder Zug ist viel wert.
+
+51
+00:02:50,025 --> 00:02:53,182
+Ich habe Vorsprünge für den Zweiten getestet.
+
+52
+00:02:53,242 --> 00:02:55,481
+Sechs Punkte reichen nicht ganz.
+
+53
+00:02:55,541 --> 00:02:59,884
+Acht sind zu viel. Gib dem Zweiten also sieben Punkte, und es
+
+54
+00:02:59,904 --> 00:03:00,885
+ist fast fair.
+
+55
+00:03:03,268 --> 00:03:07,346
+Für Schach brauchte ich keine Simulation, die Partien sind
+
+56
+00:03:07,366 --> 00:03:08,405
+schon gespielt.
+
+57
+00:03:08,465 --> 00:03:12,470
+In einer Datenbank mit rund 740.000 Partien holte Weiß 55
+
+58
+00:03:12,490 --> 00:03:13,811
+Prozent der Punkte.
+
+59
+00:03:13,871 --> 00:03:18,013
+Ein Remis zählt dabei halb, es ist also nicht ganz dasselbe
+
+60
+00:03:18,033 --> 00:03:19,565
+Maß, aber es ist klar.
+
+61
+00:03:19,625 --> 00:03:21,835
+Ein Zug zählt, sogar bei Profis.
+
+62
+00:03:25,594 --> 00:03:29,739
+Und damit zum Sonderling. Othello, auch als Reversi bekannt.
+
+63
+00:03:29,799 --> 00:03:33,713
+Beide nehmen Ecken, wenn sie können, und drehen sonst so
+
+64
+00:03:33,733 --> 00:03:35,680
+viele Steine wie möglich um.
+
+65
+00:03:36,866 --> 00:03:39,756
+Hier gewinnt der Erste nur 48,3 Prozent.
+
+66
+00:03:39,816 --> 00:03:41,686
+Anfangen ist ein Nachteil.
+
+67
+00:03:43,595 --> 00:03:46,062
+Meine beste Erklärung ist das Ende.
+
+68
+00:03:46,122 --> 00:03:48,164
+Es gibt sechzig leere Felder.
+
+69
+00:03:48,224 --> 00:03:52,511
+Muss niemand passen, macht der Zweite immer den letzten Zug,
+
+70
+00:03:52,531 --> 00:03:55,240
+und diese Steine dreht keiner mehr um.
+
+71
+00:03:55,300 --> 00:03:58,336
+Bei Othello willst du nicht das erste Wort.
+
+72
+00:03:58,396 --> 00:03:59,868
+Du willst das letzte.
+
+73
+00:04:01,879 --> 00:04:04,659
+Zurück zur unfairen Seite, mit Mancala.
+
+74
+00:04:04,719 --> 00:04:06,781
+Sechs Mulden, je vier Steine.
+
+75
+00:04:06,841 --> 00:04:10,913
+Landet der letzte in deinem Lager, bist du noch mal dran.
+
+76
+00:04:10,973 --> 00:04:13,538
+Bei Zufallszügen ist es fast gleich.
+
+77
+00:04:13,598 --> 00:04:16,019
+Wer anfängt, gewinnt 51,6 Prozent.
+
+78
+00:04:17,476 --> 00:04:21,258
+Aber bring beiden bei, die Extrazüge zu nutzen, und es
+
+79
+00:04:21,278 --> 00:04:22,455
+springt auf 58,3.
+
+80
+00:04:22,515 --> 00:04:27,563
+Der Erste kann noch mal ziehen, bevor der andere einen Stein berührt hat.
+
+81
+00:04:29,391 --> 00:04:31,933
+Und dann der Klassiker, Tic-Tac-Toe.
+
+82
+00:04:31,993 --> 00:04:35,744
+Neun Felder. Der Erste bekommt fünf, der andere vier.
+
+83
+00:04:37,185 --> 00:04:40,113
+Beide spielen wie ein abgelenkter Mensch.
+
+84
+00:04:40,173 --> 00:04:44,611
+Gewinne, wenn es geht, blocke, wenn du musst, sonst irgendwas.
+
+85
+00:04:44,671 --> 00:04:46,880
+Die Hälfte endet unentschieden.
+
+86
+00:04:46,940 --> 00:04:49,652
+Vom Rest gewinnt der Erste 64 Prozent.
+
+87
+00:04:49,712 --> 00:04:51,059
+Fast zwei von drei.
+
+88
+00:04:52,410 --> 00:04:56,392
+Das ist die Rangliste. Aber ein Spiel fehlt, denn es hat
+
+89
+00:04:56,412 --> 00:04:57,535
+nicht eine Zahl.
+
+90
+00:04:57,595 --> 00:04:59,830
+Es hat eine Kurve. Vier gewinnt.
+
+91
+00:05:00,629 --> 00:05:03,878
+Zuerst sahen die Spieler nur einen Zug voraus.
+
+92
+00:05:03,938 --> 00:05:06,689
+Sie gewinnen, wenn es geht, mehr nicht.
+
+93
+00:05:06,749 --> 00:05:09,003
+Wer anfängt, gewinnt 62 Prozent.
+
+94
+00:05:09,343 --> 00:05:11,327
+Dann zwei Züge voraus. 53,6.
+
+95
+00:05:11,387 --> 00:05:13,799
+Vier Züge, 51,3. Sechs Züge, 50,1.
+
+96
+00:05:13,859 --> 00:05:18,203
+Da war der Unterschied nicht mehr von Glück zu unterscheiden.
+
+97
+00:05:24,561 --> 00:05:28,930
+Die Lehre scheint klar. Werde besser, und das Spiel wird fair.
+
+98
+00:05:28,990 --> 00:05:31,447
+Gute Spieler heben den Vorteil auf.
+
+99
+00:05:32,401 --> 00:05:35,775
+Nur wissen wir, was am Ende dieser Kurve steht.
+
+100
+00:05:35,835 --> 00:05:38,054
+Vier gewinnt wurde 1988 gelöst.
+
+101
+00:05:38,114 --> 00:05:41,272
+Bei perfektem Spiel gewinnt immer der Erste.
+
+102
+00:05:41,332 --> 00:05:42,901
+Nicht 60 Prozent. 100.
+
+103
+00:05:44,859 --> 00:05:48,670
+Meine Spieler lernten, nicht schnell zu verlieren, aber
+
+104
+00:05:48,690 --> 00:05:52,641
+nicht, den Plan zu sehen, der seit dem ersten Zug da ist.
+
+105
+00:05:52,701 --> 00:05:56,479
+Das Spiel war nie fair. Sie konnten es nur nicht sehen.
+
+106
+00:05:57,542 --> 00:06:01,012
+Solltest du also anfangen? Bei Othello eher nicht.
+
+107
+00:06:01,072 --> 00:06:04,122
+Bei Schlangen und Leitern lohnt kein Streit.
+
+108
+00:06:04,182 --> 00:06:07,931
+Bei Tic-Tac-Toe oder Mancala: Nimm es, und sag nichts.
+
+109
+00:06:08,271 --> 00:06:12,664
+Und für einen fairen Spieleabend ist die beste Lösung auch die älteste.
+
+110
+00:06:12,724 --> 00:06:15,190
+Spielt zweimal und tauscht, wer anfängt.
+
+111
+00:06:15,520 --> 00:06:19,646
+Diese Zahlen hängen davon ab, wie meine Spieler denken, und
+
+112
+00:06:19,666 --> 00:06:22,387
+alle Regeln stehen in der Beschreibung.
+
+113
+00:06:22,447 --> 00:06:26,512
+Wenn deine Familie eine verdächtige Hausregel hat, schreib
+
+114
+00:06:26,532 --> 00:06:28,062
+sie in die Kommentare.
+
+115
+00:06:28,122 --> 00:06:29,980
+Ich stelle sie vor Gericht.

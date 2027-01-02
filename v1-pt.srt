@@ -1,0 +1,443 @@
+1
+00:00:00,300 --> 00:00:03,165
+Em Cobras e Escadas você não decide nada.
+
+2
+00:00:03,348 --> 00:00:06,299
+Joga o dado, anda, espera. Só pode ser justo, né?
+
+3
+00:00:06,598 --> 00:00:08,638
+Joguei dez milhões de vezes.
+
+4
+00:00:09,223 --> 00:00:11,834
+Quem jogou o dado primeiro ganhou mais.
+
+5
+00:00:12,203 --> 00:00:15,548
+Não por muito. Mas aí olhei outros oito jogos, e a coisa
+
+6
+00:00:15,568 --> 00:00:16,449
+ficou estranha.
+
+7
+00:00:17,219 --> 00:00:19,970
+Em um deles, começar faz você perder mais.
+
+8
+00:00:20,788 --> 00:00:24,228
+E em outro, quanto melhor você joga, mais justo ele fica.
+
+9
+00:00:24,998 --> 00:00:28,571
+Até você jogar perfeito. Aí ele é totalmente viciado.
+
+10
+00:00:30,074 --> 00:00:33,676
+Funciona assim. Para cada jogo escrevi uma simulação em que
+
+11
+00:00:33,696 --> 00:00:35,640
+os dois usam a mesma estratégia.
+
+12
+00:00:36,410 --> 00:00:39,555
+Mesmo cérebro, mesma sorte. Só muda quem começa.
+
+13
+00:00:41,958 --> 00:00:44,916
+Depois tirei os empates e fiz uma pergunta.
+
+14
+00:00:45,686 --> 00:00:49,164
+Das partidas com vencedor, quantas foram de quem começou?
+
+15
+00:00:49,934 --> 00:00:51,832
+Cinquenta por cento é justo.
+
+16
+00:00:52,602 --> 00:00:56,129
+Todo o resto é vantagem injusta, entregue antes do jogo.
+
+17
+00:00:57,713 --> 00:01:00,201
+Vamos começar leve. Cobras e Escadas.
+
+18
+00:01:00,848 --> 00:01:03,825
+Dois jogadores, um dado, número exato para chegar.
+
+19
+00:01:04,472 --> 00:01:07,597
+Quem começa ganha cinquenta vírgula oito por cento.
+
+20
+00:01:08,089 --> 00:01:10,415
+Essa pequena vantagem é só ritmo.
+
+21
+00:01:11,185 --> 00:01:15,024
+Se os dois chegassem na mesma rodada, quem começou chega antes.
+
+22
+00:01:18,065 --> 00:01:22,193
+Tentei consertar. Dei ao segundo jogador duas casas de vantagem.
+
+23
+00:01:22,963 --> 00:01:26,525
+E piorou. A vantagem do primeiro quase dobrou, para cinquenta
+
+24
+00:01:26,545 --> 00:01:27,641
+e um vírgula cinco.
+
+25
+00:01:28,847 --> 00:01:31,131
+Olhe o tabuleiro e você entende.
+
+26
+00:01:31,901 --> 00:01:34,609
+Há uma escada na casa um e outra na casa quatro.
+
+27
+00:01:35,379 --> 00:01:38,140
+Quem sai da casa dois nunca cai na primeira.
+
+28
+00:01:38,910 --> 00:01:40,775
+A ajuda era uma armadilha.
+
+29
+00:01:41,622 --> 00:01:45,367
+Agora, o Ludo. Dois jogadores, quatro peças cada, e os dois
+
+30
+00:01:45,387 --> 00:01:47,026
+capturam sempre que podem.
+
+31
+00:01:47,796 --> 00:01:51,021
+Quem começa ganha cinquenta vírgula nove por cento.
+
+32
+00:01:51,791 --> 00:01:55,648
+Uma partida tão longa dá tempo de recuperar um turno perdido.
+
+33
+00:01:56,418 --> 00:01:58,881
+E de voltar para casa, várias vezes.
+
+34
+00:02:00,849 --> 00:02:04,590
+Batalha Naval. Os dois procuram em padrão de xadrez e, quando
+
+35
+00:02:04,610 --> 00:02:06,131
+acertam, atiram em volta.
+
+36
+00:02:06,901 --> 00:02:09,883
+O primeiro, cinquenta e um vírgula seis por cento.
+
+37
+00:02:10,799 --> 00:02:12,840
+Mas aqui o conserto é grátis.
+
+38
+00:02:13,520 --> 00:02:17,142
+Em uns três por cento das partidas, os dois precisaram do
+
+39
+00:02:17,162 --> 00:02:18,547
+mesmo número de tiros.
+
+40
+00:02:19,227 --> 00:02:21,574
+Então dê ao segundo um último tiro.
+
+41
+00:02:22,255 --> 00:02:24,574
+Se ele também terminar, é empate.
+
+42
+00:02:25,254 --> 00:02:26,543
+A vantagem some.
+
+43
+00:02:27,279 --> 00:02:31,151
+Agora começa a doer. Este é o Pig, um jogo de dados com uma regra.
+
+44
+00:02:31,921 --> 00:02:35,904
+Jogue e some pontos, mas se sair um, você perde tudo daquele turno.
+
+45
+00:02:36,674 --> 00:02:38,335
+Ganha quem chegar a cem.
+
+46
+00:02:40,490 --> 00:02:44,114
+Se os dois param em vinte, quem começa ganha cinquenta e três
+
+47
+00:02:44,134 --> 00:02:45,547
+vírgula cinco por cento.
+
+48
+00:02:46,317 --> 00:02:48,840
+O jogo é curto, e cada turno vale muito.
+
+49
+00:02:50,025 --> 00:02:52,828
+Testei dar pontos de vantagem ao segundo.
+
+50
+00:02:53,598 --> 00:02:55,766
+Seis não bastam. Oito são demais.
+
+51
+00:02:56,536 --> 00:03:01,068
+Então, se jogar em casa, dê sete pontos ao segundo, e fica quase justo.
+
+52
+00:03:03,268 --> 00:03:07,094
+Para o xadrez não precisei simular, porque as pessoas já jogaram.
+
+53
+00:03:07,864 --> 00:03:11,638
+Em um banco com cerca de setecentas e quarenta mil partidas,
+
+54
+00:03:11,658 --> 00:03:15,305
+as brancas fizeram cinquenta e cinco por cento dos pontos.
+
+55
+00:03:16,075 --> 00:03:20,457
+Ali o empate conta metade, então não é a mesma medida, mas está claro.
+
+56
+00:03:21,227 --> 00:03:23,817
+Um lance importa, até para especialistas.
+
+57
+00:03:25,594 --> 00:03:27,596
+E chegamos ao estranho do grupo.
+
+58
+00:03:28,366 --> 00:03:30,793
+Othello, também vendido como Reversi.
+
+59
+00:03:31,563 --> 00:03:35,844
+Os dois pegam cantos quando podem e, se não, viram o máximo de peças.
+
+60
+00:03:36,866 --> 00:03:40,826
+Aqui, o primeiro ganha só quarenta e oito vírgula três por cento.
+
+61
+00:03:41,395 --> 00:03:43,228
+Começar é uma desvantagem.
+
+62
+00:03:43,595 --> 00:03:45,697
+Minha melhor explicação é o final.
+
+63
+00:03:46,467 --> 00:03:50,054
+São sessenta casas vazias. Se ninguém passar, o segundo
+
+64
+00:03:50,074 --> 00:03:53,793
+sempre faz a última jogada, e essas peças não viram mais.
+
+65
+00:03:54,563 --> 00:03:57,244
+No Othello você não quer a primeira palavra.
+
+66
+00:03:58,014 --> 00:03:59,088
+Quer a última.
+
+67
+00:04:01,879 --> 00:04:04,323
+De volta ao lado injusto, com o Mancala.
+
+68
+00:04:04,771 --> 00:04:07,189
+Seis casas, quatro sementes em cada.
+
+69
+00:04:07,638 --> 00:04:10,970
+Se a última cair no seu depósito, você joga de novo.
+
+70
+00:04:11,418 --> 00:04:13,496
+Jogando ao acaso, é quase igual.
+
+71
+00:04:13,944 --> 00:04:16,904
+Quem começa ganha cinquenta e um vírgula seis.
+
+72
+00:04:17,476 --> 00:04:21,338
+Mas ensine os dois a usar os turnos extras, e isso salta para
+
+73
+00:04:21,358 --> 00:04:23,247
+cinquenta e oito vírgula três.
+
+74
+00:04:24,017 --> 00:04:28,096
+O primeiro pode repetir antes de o outro tocar em uma semente.
+
+75
+00:04:29,391 --> 00:04:31,761
+E então vem o clássico, o Jogo da Velha.
+
+76
+00:04:32,531 --> 00:04:35,614
+Nove casas. O primeiro usa cinco, e o outro quatro.
+
+77
+00:04:37,185 --> 00:04:40,017
+Dei aos dois os hábitos de um humano distraído.
+
+78
+00:04:40,787 --> 00:04:44,120
+Ganhe se puder, bloqueie se precisar, senão qualquer casa.
+
+79
+00:04:44,889 --> 00:04:48,395
+Metade dá empate. Do resto, quem começa ganha sessenta e
+
+80
+00:04:48,415 --> 00:04:49,465
+quatro por cento.
+
+81
+00:04:50,235 --> 00:04:51,735
+Quase duas em três.
+
+82
+00:04:52,410 --> 00:04:55,635
+Esse é o ranking. Mas deixei um jogo de fora, porque ele não
+
+83
+00:04:55,655 --> 00:04:56,392
+tem um número.
+
+84
+00:04:57,162 --> 00:04:58,933
+Tem uma curva. Lig Quatro.
+
+85
+00:05:00,629 --> 00:05:03,807
+Comecei com jogadores que só veem um lance à frente.
+
+86
+00:05:03,994 --> 00:05:06,201
+Se podem ganhar, ganham, e só isso.
+
+87
+00:05:06,388 --> 00:05:09,014
+Quem começa ganha sessenta e dois por cento.
+
+88
+00:05:09,343 --> 00:05:12,043
+Depois deixei os dois verem dois lances.
+
+89
+00:05:12,564 --> 00:05:14,753
+Cinquenta e três vírgula seis.
+
+90
+00:05:15,273 --> 00:05:17,937
+Quatro lances, cinquenta e um vírgula três.
+
+91
+00:05:18,458 --> 00:05:20,485
+Seis lances, cinquenta vírgula um.
+
+92
+00:05:21,005 --> 00:05:23,937
+Aí a diferença já não se distingue da sorte.
+
+93
+00:05:24,561 --> 00:05:27,643
+A lição parece óbvia. Melhore, e o jogo fica justo.
+
+94
+00:05:28,413 --> 00:05:30,696
+Bons jogadores anulam a vantagem.
+
+95
+00:05:32,401 --> 00:05:34,853
+Só que sabemos o que há no fim dessa curva.
+
+96
+00:05:35,232 --> 00:05:38,994
+O Lig Quatro foi resolvido em mil novecentos e oitenta e oito.
+
+97
+00:05:39,373 --> 00:05:42,119
+Com jogo perfeito, o primeiro sempre ganha.
+
+98
+00:05:42,498 --> 00:05:44,399
+Não sessenta por cento. Cem.
+
+99
+00:05:44,859 --> 00:05:48,382
+Meus jogadores aprenderam a não perder rápido, mas não a ver
+
+100
+00:05:48,402 --> 00:05:50,981
+o plano que está ali desde o primeiro lance.
+
+101
+00:05:51,751 --> 00:05:54,825
+O jogo nunca foi justo. Eles só não enxergavam.
+
+102
+00:05:57,542 --> 00:06:00,374
+Então, vale a pena começar? No Othello, melhor não.
+
+103
+00:06:01,144 --> 00:06:03,428
+Em Cobras e Escadas, nem discuta.
+
+104
+00:06:04,198 --> 00:06:07,455
+No Jogo da Velha ou no Mancala, comece, e fique quieto.
+
+105
+00:06:08,271 --> 00:06:11,699
+E se você quer uma noite de jogos justa, o melhor conserto é
+
+106
+00:06:11,719 --> 00:06:12,503
+o mais antigo.
+
+107
+00:06:12,731 --> 00:06:15,213
+Joguem duas vezes e troquem quem começa.
+
+108
+00:06:15,520 --> 00:06:19,106
+Esses números dependem de como meus jogadores pensam, e as
+
+109
+00:06:19,126 --> 00:06:20,723
+regras estão na descrição.
+
+110
+00:06:21,493 --> 00:06:25,986
+Se a sua família tem uma regra caseira suspeita, escreva nos comentários.
+
+111
+00:06:26,756 --> 00:06:28,102
+Eu coloco à prova.

@@ -1,0 +1,32 @@
+9 jeux classiques, du plus juste au plus injuste
+Quel avantage a celui qui commence dans les grands classiques ? J'ai simulé huit jeux, cherché les données des échecs et classé les neuf du plus juste au plus truqué. L'un punit celui qui commence. Un autre devient plus juste quand tu joues mieux, jusqu'au moment où il ne l'est plus du tout.
+
+À voir ensuite : un singe qui joue au hasard contre un ordinateur, dans 12 jeux classiques
+https://youtu.be/GcQcEBKyyE0
+
+Chapitres
+0:00 Commencer, un avantage ?
+0:30 La méthode
+0:57 Serpents et Échelles
+1:41 Ludo
+2:01 Bataille navale
+2:27 Pig
+3:03 Échecs
+3:26 Othello (Reversi)
+4:02 Mancala
+4:29 Morpion
+4:52 Le classement
+5:01 Puissance 4
+5:57 Alors, faut-il commencer ?
+
+Règles
+Les pourcentages portent sur les parties gagnées, sans les nuls, sauf aux échecs, où un nul compte pour un demi-point. Les deux joueurs ont toujours la même stratégie. D'autres stratégies donneront d'autres chiffres.
+Victoires du premier / du second / nuls : Morpion 31,2 / 17,4 / 51,5. Mancala 55,4 / 39,6 / 5,0. Othello 46,4 / 49,6 / 4,0. Les règles complètes sont dans la description en anglais.
+
+Sources
+Échecs : statistiques de Chessgames.com, 739 769 parties, janvier 2015, citées sur Wikipédia (First-move advantage in chess).
+Puissance 4 : résolu en 1988 par James D. Allen et, séparément, par Victor Allis.
+
+La voix est synthétique. Les simulations, le texte et l'animation ont été faits pour cette vidéo. Les noms des jeux appartiennent à leurs propriétaires. Cette chaîne n'est affiliée à aucun éditeur.
+
+#jeuxdesociete #probabilites #simulation

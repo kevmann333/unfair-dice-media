@@ -1,0 +1,34 @@
+9 klassische Spiele, von fair bis völlig unfair
+Wie groß ist der Vorteil, wenn du anfängst? Ich habe acht klassische Spiele simuliert, die Zahlen für Schach gesucht und alle neun von fair bis unfair sortiert. Eines bestraft den, der anfängt. Ein anderes wird fairer, je besser du spielst, bis es das plötzlich nicht mehr ist.
+
+Der Ton ist Englisch, deutsche Untertitel sind dabei.
+
+Als Nächstes: Ein Affe spielt 12 klassische Spiele gegen einen Computer
+https://youtu.be/GcQcEBKyyE0
+
+Kapitel
+0:00 Ist Anfangen ein Vorteil?
+0:30 So funktioniert der Test
+0:57 Schlangen und Leitern
+1:41 Ludo
+2:01 Schiffe versenken
+2:27 Pig
+3:03 Schach
+3:26 Othello (Reversi)
+4:02 Mancala
+4:29 Tic-Tac-Toe
+4:52 Die Rangliste
+5:01 Vier gewinnt
+5:57 Solltest du also anfangen?
+
+Regeln
+Die Prozentzahlen gelten für entschiedene Spiele ohne Unentschieden, außer bei Schach, wo ein Remis halb zählt. Beide Spieler nutzen immer dieselbe Strategie. Andere Strategien ergeben andere Zahlen.
+Siege des Ersten / des Zweiten / Unentschieden: Tic-Tac-Toe 31,2 / 17,4 / 51,5. Mancala 55,4 / 39,6 / 5,0. Othello 46,4 / 49,6 / 4,0. Die vollständigen Regeln stehen in der englischen Beschreibung.
+
+Quellen
+Schach: Statistik von Chessgames.com, 739.769 Partien, Januar 2015, zitiert bei Wikipedia (First-move advantage in chess).
+Vier gewinnt: 1988 gelöst von James D. Allen und unabhängig davon von Victor Allis.
+
+Die Stimme ist synthetisch. Simulationen, Text und Animation wurden für dieses Video gemacht. Die Namen der Spiele gehören ihren Inhabern. Dieser Kanal ist mit keinem Verlag verbunden.
+
+#brettspiele #wahrscheinlichkeit #simulation

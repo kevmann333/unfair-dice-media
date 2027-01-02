@@ -1,0 +1,30 @@
+Der beste erste Zug in 8 klassischen Spielen
+Was ist der beste erste Zug bei Vier gewinnt, Tic-Tac-Toe, Schach, Schiffe versenken oder Minesweeper? Ich habe den ersten Zug in acht klassischen Spielen mit Simulationen und einem Schachprogramm getestet und danach sortiert, wie viel er ausmacht. In einem Spiel ist er egal. In einem anderen entscheidet ein einziger Zug alles.
+
+Der Ton ist Englisch, deutsche Untertitel sind dabei.
+
+Als Nächstes: 9 klassische Spiele, von fair bis völlig unfair
+https://youtu.be/M61J59pGNWI
+
+Kapitel
+0:00 Schon verloren
+0:29 Othello
+0:42 Schach
+1:11 Tic-Tac-Toe
+1:50 Galgenmännchen
+2:16 Schiffe versenken
+2:48 Minesweeper
+3:29 Mancala
+4:24 Vier gewinnt
+4:50 Hilft ein guter Zug einem Affen?
+5:18 Die ganze Liste
+
+So habe ich getestet
+Tic-Tac-Toe: 4 Millionen Partien pro Eröffnung. Galgenmännchen: die 20.000 häufigsten englischen Wörter mit 4 bis 12 Buchstaben, im Deutschen sind die Zahlen also andere. Schiffe versenken: 20 Millionen zufällige Flotten. Minesweeper: 9x9 mit 10 Minen; der erste Klick ist nie eine Mine. Mancala (Kalah): 6 Mulden, 4 Steine, 3 Millionen Partien pro Mulde. Schach: Stockfish 16, Tiefe 22. Vier gewinnt: bekannte Ergebnisse bei perfektem Spiel. Alle Details stehen in der englischen Beschreibung. Andere Strategien ergeben andere Zahlen.
+
+Quellen
+Vier gewinnt: 1988 gelöst von James D. Allen und unabhängig davon von Victor Allis. Ergebnisse pro Spalte: Wikipedia, Connect Four. Wörter: wordfreq.
+
+Die Stimme ist synthetisch. Simulationen, Text, Animation, Musik und Ton wurden für dieses Video gemacht. Die Namen der Spiele gehören ihren Inhabern. Dieser Kanal ist mit keinem Verlag verbunden.
+
+#brettspiele #strategie #simulation

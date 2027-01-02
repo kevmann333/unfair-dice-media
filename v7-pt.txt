@@ -1,0 +1,28 @@
+A melhor primeira jogada em 8 jogos clássicos
+Qual é a melhor primeira jogada no Lig Quatro, Jogo da Velha, xadrez, Batalha Naval ou Campo Minado? Testei a primeira jogada em oito jogos clássicos com simulações e um programa de xadrez, e ordenei por quanto ela importa. Em um, tanto faz. Em outro, uma única jogada decide tudo.
+
+Veja depois: 9 jogos clássicos, do mais justo ao mais injusto
+https://youtu.be/M61J59pGNWI
+
+Capítulos
+0:00 Ele já perdeu
+0:29 Othello
+0:42 Xadrez
+1:11 Jogo da Velha
+1:50 Forca
+2:16 Batalha Naval
+2:48 Campo Minado
+3:29 Mancala
+4:24 Lig Quatro
+4:50 Uma boa jogada ajuda um macaco?
+5:18 A lista completa
+
+Como testei
+Jogo da Velha: 4 milhões de partidas por abertura. Forca: as 20.000 palavras mais comuns do inglês com 4 a 12 letras, então em português os números são outros. Batalha Naval: 20 milhões de frotas ao acaso. Campo Minado: tabuleiro 9x9 com 10 minas; o primeiro clique nunca é uma mina. Mancala (Kalah): 6 casas, 4 pedras, 3 milhões de partidas por casa. Xadrez: Stockfish 16, profundidade 22. Lig Quatro: resultados conhecidos com jogo perfeito. Os detalhes estão na descrição em inglês. Outras estratégias darão outros números.
+
+Fontes
+Lig Quatro: resolvido em 1988 por James D. Allen e, de forma independente, por Victor Allis. Resultados por coluna: Wikipedia, Connect Four. Palavras: wordfreq.
+
+A voz é sintética. As simulações, o roteiro, a animação, a música e o som foram feitos para este vídeo. Os nomes dos jogos pertencem aos seus donos. Este canal não é afiliado a nenhuma editora.
+
+#jogosdetabuleiro #estrategia #simulacao

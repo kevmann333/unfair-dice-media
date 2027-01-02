@@ -1,0 +1,32 @@
+9 jogos clássicos, do mais justo ao mais injusto
+Quanta vantagem tem quem começa nos jogos de sempre? Simulei oito jogos clássicos, busquei os dados do xadrez e ordenei os nove do mais justo ao mais viciado. Um deles castiga quem começa. Outro fica mais justo quanto melhor você joga, até que de repente deixa de ser.
+
+Veja depois: um macaco que joga ao acaso contra um computador, em 12 jogos clássicos
+https://youtu.be/GcQcEBKyyE0
+
+Capítulos
+0:00 Começar é uma vantagem?
+0:30 Como funciona o teste
+0:57 Cobras e Escadas
+1:41 Ludo
+2:01 Batalha Naval
+2:27 Pig
+3:03 Xadrez
+3:26 Othello (Reversi)
+4:02 Mancala
+4:29 Jogo da Velha
+4:52 O ranking
+5:01 Lig Quatro
+5:57 Então, vale a pena começar?
+
+Regras
+As porcentagens são de partidas com vencedor, sem empates, exceto no xadrez, onde o empate vale meio ponto. Os dois jogadores usam sempre a mesma estratégia. Outras estratégias darão outros números.
+Vitórias do primeiro / do segundo / empates: Jogo da Velha 31,2 / 17,4 / 51,5. Mancala 55,4 / 39,6 / 5,0. Othello 46,4 / 49,6 / 4,0. As regras completas estão na descrição em inglês.
+
+Fontes
+Xadrez: estatísticas do Chessgames.com, 739.769 partidas, janeiro de 2015, citadas na Wikipedia (First-move advantage in chess).
+Lig Quatro: resolvido em 1988 por James D. Allen e, de forma independente, por Victor Allis.
+
+A voz é sintética. As simulações, o roteiro e a animação foram feitos para este vídeo. Os nomes dos jogos pertencem aos seus donos. Este canal não é afiliado a nenhuma editora.
+
+#jogosdetabuleiro #probabilidade #simulacao

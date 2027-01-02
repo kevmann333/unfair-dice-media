@@ -1,0 +1,459 @@
+1
+00:00:00,300 --> 00:00:02,747
+Aux Serpents et Échelles, tu ne décides de rien.
+
+2
+00:00:02,992 --> 00:00:04,697
+Tu lances, tu avances, tu espères.
+
+3
+00:00:04,943 --> 00:00:06,249
+Donc c'est juste, non ?
+
+4
+00:00:06,598 --> 00:00:08,111
+J'y ai joué dix millions de fois.
+
+5
+00:00:08,881 --> 00:00:11,242
+Celui qui lance en premier gagne plus souvent.
+
+6
+00:00:12,203 --> 00:00:15,155
+Pas de beaucoup. Mais j'ai testé huit autres jeux, et c'est
+
+7
+00:00:15,175 --> 00:00:15,910
+devenu bizarre.
+
+8
+00:00:16,680 --> 00:00:19,313
+Dans l'un d'eux, commencer te fait perdre plus souvent.
+
+9
+00:00:20,788 --> 00:00:23,556
+Et dans un autre, mieux tu joues, plus c'est équitable.
+
+10
+00:00:24,326 --> 00:00:27,151
+Jusqu'au jeu parfait. Là, il est complètement truqué.
+
+11
+00:00:30,074 --> 00:00:33,334
+Voici la méthode. Pour chaque jeu, j'ai écrit une simulation
+
+12
+00:00:33,354 --> 00:00:35,192
+où les deux ont la même stratégie.
+
+13
+00:00:35,962 --> 00:00:39,342
+Même cerveau, même chance. Seul change celui qui commence.
+
+14
+00:00:41,958 --> 00:00:43,692
+Puis j'ai retiré les matchs nuls.
+
+15
+00:00:44,462 --> 00:00:47,804
+Parmi les parties gagnées, combien vont à celui qui commence ?
+
+16
+00:00:48,574 --> 00:00:50,259
+Cinquante pour cent, c'est juste.
+
+17
+00:00:51,029 --> 00:00:54,550
+Tout le reste est un avantage injuste, donné avant même de jouer.
+
+18
+00:00:57,713 --> 00:01:00,167
+On commence en douceur. Serpents et Échelles.
+
+19
+00:01:00,937 --> 00:01:03,483
+Deux joueurs, un dé, arrivée au chiffre exact.
+
+20
+00:01:04,253 --> 00:01:06,776
+Le premier gagne à cinquante virgule huit pour cent.
+
+21
+00:01:08,089 --> 00:01:10,095
+Ce petit avantage, c'est le tempo.
+
+22
+00:01:10,865 --> 00:01:14,544
+Si les deux arrivent au même tour, celui qui a commencé arrive avant.
+
+23
+00:01:18,065 --> 00:01:21,670
+J'ai voulu réparer ça. J'ai donné deux cases d'avance au second.
+
+24
+00:01:22,440 --> 00:01:26,050
+Et c'est devenu pire. L'avantage du premier a presque doublé,
+
+25
+00:01:26,070 --> 00:01:27,895
+à cinquante et un virgule cinq.
+
+26
+00:01:28,847 --> 00:01:32,120
+Regarde le plateau. Il y a une échelle sur la case un et une
+
+27
+00:01:32,140 --> 00:01:33,218
+autre sur la quatre.
+
+28
+00:01:33,988 --> 00:01:37,010
+En partant de la case deux, tu rates toujours la première.
+
+29
+00:01:37,780 --> 00:01:39,272
+Le cadeau était un piège.
+
+30
+00:01:41,622 --> 00:01:44,722
+Ensuite, le Ludo. Deux joueurs, quatre pions chacun, et on
+
+31
+00:01:44,742 --> 00:01:45,959
+capture dès qu'on peut.
+
+32
+00:01:46,729 --> 00:01:49,404
+Le premier gagne à cinquante virgule neuf pour cent.
+
+33
+00:01:50,174 --> 00:01:53,737
+Une partie aussi longue laisse le temps de rattraper un tour perdu.
+
+34
+00:01:54,507 --> 00:01:56,823
+Et de rentrer à la maison, encore et encore.
+
+35
+00:02:00,849 --> 00:02:03,862
+Bataille navale. Les deux cherchent en damier, puis tirent
+
+36
+00:02:03,882 --> 00:02:05,222
+autour quand ils touchent.
+
+37
+00:02:05,992 --> 00:02:08,650
+Le premier, cinquante et un virgule six pour cent.
+
+38
+00:02:10,799 --> 00:02:12,455
+Mais ici, réparer est gratuit.
+
+39
+00:02:13,225 --> 00:02:16,412
+Dans environ trois pour cent des parties, il fallait le même
+
+40
+00:02:16,432 --> 00:02:17,214
+nombre de tirs.
+
+41
+00:02:17,984 --> 00:02:19,857
+Alors donne au second un dernier tir.
+
+42
+00:02:20,627 --> 00:02:22,326
+S'il finit aussi, match nul.
+
+43
+00:02:23,097 --> 00:02:24,364
+L'avantage disparaît.
+
+44
+00:02:27,279 --> 00:02:31,454
+Maintenant, ça fait mal. Voici Pig, un jeu de dés avec une seule règle.
+
+45
+00:02:32,224 --> 00:02:35,671
+Lance et additionne, mais sur un un, tu perds tous les points du tour.
+
+46
+00:02:36,441 --> 00:02:37,820
+Le premier à cent gagne.
+
+47
+00:02:40,490 --> 00:02:42,957
+Si les deux s'arrêtent à vingt, le premier gagne à
+
+48
+00:02:42,977 --> 00:02:44,897
+cinquante-trois virgule cinq pour cent.
+
+49
+00:02:45,667 --> 00:02:47,510
+C'est court, et chaque tour compte beaucoup.
+
+50
+00:02:50,025 --> 00:02:52,335
+J'ai testé des points d'avance pour le second.
+
+51
+00:02:53,105 --> 00:02:56,218
+Six, pas assez. Huit, trop. Donc à la maison, donne sept
+
+52
+00:02:56,238 --> 00:02:58,511
+points au second, et c'est presque juste.
+
+53
+00:03:03,268 --> 00:03:06,529
+Pour les échecs, pas besoin de simuler, les gens ont déjà joué.
+
+54
+00:03:07,299 --> 00:03:10,379
+Sur environ sept cent quarante mille parties, les blancs ont
+
+55
+00:03:10,399 --> 00:03:12,497
+pris cinquante-cinq pour cent des points.
+
+56
+00:03:13,267 --> 00:03:16,027
+Un nul y compte pour moitié, ce n'est donc pas la même
+
+57
+00:03:16,047 --> 00:03:17,314
+mesure, mais c'est clair.
+
+58
+00:03:18,085 --> 00:03:20,462
+Un seul coup compte, même chez les experts.
+
+59
+00:03:25,594 --> 00:03:28,193
+Et voici l'intrus. Othello, aussi appelé Reversi.
+
+60
+00:03:28,963 --> 00:03:31,606
+Les deux prennent les coins s'ils peuvent, sinon ils
+
+61
+00:03:31,626 --> 00:03:33,194
+retournent un maximum de pions.
+
+62
+00:03:36,866 --> 00:03:40,167
+Ici, le premier ne gagne qu'à quarante-huit virgule trois pour cent.
+
+63
+00:03:40,937 --> 00:03:42,555
+Commencer est un désavantage.
+
+64
+00:03:43,595 --> 00:03:45,559
+Ma meilleure explication, c'est la fin.
+
+65
+00:03:46,329 --> 00:03:47,975
+Il y a soixante cases vides.
+
+66
+00:03:48,745 --> 00:03:51,583
+Si personne ne passe, le second joue toujours le dernier
+
+67
+00:03:51,603 --> 00:03:53,369
+coup, et ces pions ne bougent plus.
+
+68
+00:03:54,139 --> 00:03:56,007
+À Othello, tu ne veux pas le premier mot.
+
+69
+00:03:56,777 --> 00:03:57,790
+Tu veux le dernier.
+
+70
+00:04:01,879 --> 00:04:04,166
+Retour à l'injustice, avec le Mancala.
+
+71
+00:04:04,936 --> 00:04:06,623
+Six trous, quatre graines chacun.
+
+72
+00:04:07,393 --> 00:04:09,897
+Si la dernière tombe dans ton grenier, tu rejoues.
+
+73
+00:04:10,667 --> 00:04:12,223
+Au hasard, c'est presque égal.
+
+74
+00:04:12,993 --> 00:04:15,478
+Le premier gagne à cinquante et un virgule six.
+
+75
+00:04:17,476 --> 00:04:20,597
+Mais apprends-leur à prendre les tours bonus, et ça saute à
+
+76
+00:04:20,617 --> 00:04:22,141
+cinquante-huit virgule trois.
+
+77
+00:04:22,911 --> 00:04:25,961
+Le premier peut rejouer avant que l'autre touche une graine.
+
+78
+00:04:29,391 --> 00:04:31,487
+Et puis il y a le classique, le Morpion.
+
+79
+00:04:32,257 --> 00:04:35,361
+Neuf cases. Le premier en prend cinq, l'autre quatre.
+
+80
+00:04:37,185 --> 00:04:39,718
+Je leur ai donné les réflexes d'un humain distrait.
+
+81
+00:04:40,488 --> 00:04:43,331
+Gagne si tu peux, bloque si tu dois, sinon au hasard.
+
+82
+00:04:44,101 --> 00:04:47,410
+La moitié finit en nul. Pour le reste, le premier gagne à
+
+83
+00:04:47,430 --> 00:04:48,928
+soixante-quatre pour cent.
+
+84
+00:04:49,698 --> 00:04:50,955
+Presque deux sur trois.
+
+85
+00:04:52,410 --> 00:04:55,541
+Voilà le classement. Mais j'ai laissé un jeu de côté, car il
+
+86
+00:04:55,561 --> 00:04:56,538
+n'a pas un chiffre.
+
+87
+00:04:57,308 --> 00:04:59,146
+Il a une courbe. Puissance Quatre.
+
+88
+00:05:00,629 --> 00:05:03,324
+J'ai commencé avec des joueurs qui voient un seul coup.
+
+89
+00:05:04,094 --> 00:05:05,669
+Ils gagnent s'ils peuvent, c'est tout.
+
+90
+00:05:06,439 --> 00:05:08,471
+Le premier gagne à soixante-deux pour cent.
+
+91
+00:05:09,343 --> 00:05:12,305
+Puis deux coups d'avance. Cinquante-trois virgule six.
+
+92
+00:05:13,075 --> 00:05:15,201
+Quatre coups, cinquante et un virgule trois.
+
+93
+00:05:15,971 --> 00:05:17,587
+Six coups, cinquante virgule un.
+
+94
+00:05:18,357 --> 00:05:20,505
+Là, l'écart ne se distingue plus du hasard.
+
+95
+00:05:24,561 --> 00:05:28,068
+La leçon semble évidente. Progresse, et le jeu devient juste.
+
+96
+00:05:28,838 --> 00:05:30,683
+Les bons joueurs annulent l'avantage.
+
+97
+00:05:32,401 --> 00:05:34,346
+Sauf qu'on connaît la fin de cette courbe.
+
+98
+00:05:35,116 --> 00:05:37,714
+Puissance Quatre a été résolu en mille neuf cent
+
+99
+00:05:37,734 --> 00:05:38,696
+quatre-vingt-huit.
+
+100
+00:05:39,466 --> 00:05:41,538
+En jeu parfait, le premier gagne toujours.
+
+101
+00:05:42,308 --> 00:05:43,801
+Pas soixante pour cent. Cent.
+
+102
+00:05:44,859 --> 00:05:48,129
+Mes joueurs ont appris à ne plus perdre vite, mais pas à voir
+
+103
+00:05:48,149 --> 00:05:50,394
+le plan qui est là depuis le premier coup.
+
+104
+00:05:51,164 --> 00:05:52,855
+Le jeu n'a jamais été juste.
+
+105
+00:05:53,625 --> 00:05:54,763
+Ils ne le voyaient pas.
+
+106
+00:05:57,542 --> 00:06:00,244
+Alors, faut-il commencer ? À Othello, plutôt non.
+
+107
+00:06:01,014 --> 00:06:03,531
+Aux Serpents et Échelles, inutile d'en débattre.
+
+108
+00:06:04,301 --> 00:06:06,942
+Au Morpion ou au Mancala, commence, et ne dis rien.
+
+109
+00:06:08,271 --> 00:06:11,397
+Et pour une soirée jeux équitable, la meilleure solution est
+
+110
+00:06:11,417 --> 00:06:12,236
+la plus vieille.
+
+111
+00:06:12,871 --> 00:06:15,141
+Jouez deux fois, et échangez le premier tour.
+
+112
+00:06:15,520 --> 00:06:18,453
+Ces chiffres dépendent de la façon de jouer, et les règles
+
+113
+00:06:18,473 --> 00:06:19,726
+sont dans la description.
+
+114
+00:06:20,496 --> 00:06:24,143
+Si ta famille a une règle maison suspecte, écris-la en commentaire.
+
+115
+00:06:24,913 --> 00:06:26,286
+Je la mettrai à l'épreuve.

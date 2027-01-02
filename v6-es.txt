@@ -1,0 +1,42 @@
+Puse a un mono a jugar 12 juegos clásicos contra un computador
+Un mono que solo hace jugadas legales al azar juega 12 juegos clásicos contra un computador fuerte, más de 50 millones de rondas. En dos juegos es igual de bueno que el computador. En otros dos no ganó ni una vez. Luego recibió una frase de consejo por juego.
+
+Todos los números salen de mis propias simulaciones.
+
+Capítulos
+0:00 Mango y Otto
+0:33 ¿Suerte o habilidad?
+0:54 Serpientes y Escaleras
+1:11 Piedra, Papel o Tijera
+1:32 Uno
+1:48 Monopoly
+2:12 Pig
+2:29 Ludo
+2:43 Mancala
+2:55 Conecta Cuatro
+3:07 Batalla Naval
+3:28 Yahtzee
+3:51 Ajedrez
+4:25 Tres en Raya
+4:47 La lista completa
+5:01 Una frase por juego
+5:15 Pig, una frase
+5:43 Uno y Monopoly
+6:50 El plan que sale mal
+7:08 Dos números por juego
+
+Cómo se probó
+Mango elige al azar entre las jugadas permitidas. Los jugadores se turnan para empezar. Los porcentajes son victorias de Mango; los empates se cuentan aparte. Otto es fuerte, no perfecto; solo el Tres en Raya se juega de forma perfecta. Las reglas y todos los resultados están en la descripción en inglés.
+
+Los nombres de los juegos pertenecen a sus dueños. Este video no está afiliado a ninguno de ellos. Todos los tableros y figuras son diseños propios.
+
+Fuentes (consultadas en diciembre de 2026)
+Pig y la regla de parar en 20: https://en.wikipedia.org/wiki/Pig_(dice_game)
+Mate del loco: https://en.wikipedia.org/wiki/Fool%27s_mate
+Stockfish: https://stockfishchess.org
+
+La simulación, la animación, el guion, la música y los efectos son propios. La voz es sintética.
+
+Mira después: 9 juegos clásicos, del más justo al más injusto https://youtu.be/M61J59pGNWI
+
+#juegosdemesa #simulacion
