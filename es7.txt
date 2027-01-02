@@ -1,0 +1,28 @@
+La mejor primera jugada en 8 juegos clásicos
+¿Cuál es la mejor primera jugada en Conecta Cuatro, Tres en Raya, ajedrez, Batalla Naval o Buscaminas? Probé la primera jugada en ocho juegos clásicos con simulaciones y un programa de ajedrez, y los ordené según cuánto importa. En uno da igual. En otro, una sola jugada lo decide todo.
+
+Mira después: 9 juegos clásicos, del más justo al más injusto
+https://youtu.be/M61J59pGNWI
+
+Capítulos
+0:00 Ya perdió
+0:29 Othello
+0:42 Ajedrez
+1:11 Tres en Raya
+1:50 El Ahorcado
+2:16 Batalla Naval
+2:48 Buscaminas
+3:29 Mancala
+4:24 Conecta Cuatro
+4:50 ¿Ayuda una buena jugada a un mono?
+5:18 La lista completa
+
+Cómo lo probé
+Tres en Raya: 4 millones de partidas por jugada inicial. Ahorcado: las 20.000 palabras más comunes del inglés con 4 a 12 letras, así que en español los números son distintos. Batalla Naval: 20 millones de flotas al azar. Buscaminas: tablero de 9x9 con 10 minas; el primer clic nunca es una mina. Mancala (Kalah): 6 hoyos, 4 piedras, 3 millones de partidas por hoyo. Ajedrez: Stockfish 16, profundidad 22. Conecta Cuatro: resultados conocidos con juego perfecto. Los detalles están en la descripción en inglés. Con otras estrategias saldrán otros números.
+
+Fuentes
+Conecta Cuatro: resuelto en 1988 por James D. Allen y, por separado, Victor Allis. Resultados por columna: Wikipedia, Connect Four. Palabras: wordfreq.
+
+La voz es sintética. Las simulaciones, el guion, la animación, la música y el sonido se hicieron para este video. Los nombres de los juegos pertenecen a sus dueños. Este canal no está afiliado a ninguna editorial.
+
+#juegosdemesa #estrategia #simulacion

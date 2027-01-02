@@ -1,0 +1,32 @@
+9 juegos clásicos, del más justo al más injusto
+¿Cuánta ventaja tiene quien empieza en los juegos de toda la vida? Simulé ocho juegos clásicos, busqué los datos del ajedrez y ordené los nueve del más justo al más amañado. Uno castiga a quien empieza. Otro se vuelve más justo cuanto mejor juegas, hasta que de repente deja de serlo.
+
+Mira después: un mono que juega al azar contra un computador, en 12 juegos clásicos
+https://youtu.be/GcQcEBKyyE0
+
+Capítulos
+0:00 ¿Empezar es una ventaja?
+0:30 Cómo funciona la prueba
+0:57 Serpientes y Escaleras
+1:41 Ludo
+2:01 Batalla Naval
+2:27 Pig
+3:03 Ajedrez
+3:26 Othello (Reversi)
+4:02 Mancala
+4:29 Tres en Raya
+4:52 El ranking
+5:01 Conecta Cuatro
+5:57 Entonces, ¿conviene empezar?
+
+Reglas
+Los porcentajes son partidas con ganador, sin empates, salvo en ajedrez, donde el empate cuenta medio punto. Los dos jugadores usan siempre la misma estrategia. Con otras estrategias saldrán otros números.
+Victorias del primero / del segundo / empates: Tres en Raya 31,2 / 17,4 / 51,5. Mancala 55,4 / 39,6 / 5,0. Othello 46,4 / 49,6 / 4,0. Las reglas completas están en la descripción en inglés.
+
+Fuentes
+Ajedrez: estadísticas de Chessgames.com, 739.769 partidas, enero de 2015, citadas en Wikipedia (First-move advantage in chess).
+Conecta Cuatro: resuelto en 1988 por James D. Allen y, por separado, Victor Allis.
+
+La voz es sintética. Las simulaciones, el guion y la animación se hicieron para este video. Los nombres de los juegos pertenecen a sus dueños. Este canal no está afiliado a ninguna editorial.
+
+#juegosdemesa #probabilidad #simulacion
